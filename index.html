@@ -1,0 +1,1626 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baby Central Brooklyn</title>
+<meta name="description" content="Shop baby gear and furniture at Baby Central Brooklyn.">
+<link rel="canonical" id="canonical" href="https://product.mystrollers.com/">
+<meta property="og:type" content="product"><meta property="og:title" id="ogtitle" content="Baby Central Brooklyn">
+<meta property="og:image" id="ogimage" content="">
+<link rel="preconnect" href="https://cdn.shoplightspeed.com">
+<link rel="preconnect" href="https://sywoefzcfpeazlfdgltk.supabase.co">
+<link rel="preload" href="catalog.json" as="fetch" crossorigin>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#222;background:#fff}
+.bc-header{background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.bc-top{display:flex;align-items:center;gap:34px;padding:10px 28px 12px;background:#fff}
+/* Header logo ORIGINAL size (Mike Dec 29 2026 correction: revert
+   double; he meant brand logos in search, doubled below). */
+.bc-burger{display:none;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;padding:6px;color:#222}
+/* No lines/borders around header logos (Mike Dec 29 8:41 PM):
+   divider baked into logo.png removed; guard against link/img
+   borders. Product imports this header CSS verbatim = identical. */
+.bc-brandlogo{flex:none;text-decoration:none;line-height:0;border:0;outline:0;box-shadow:none}
+.bc-brandlogo img{height:66px;width:auto;max-width:360px;object-fit:contain;display:block;border:0;outline:0;box-shadow:none}
+.bc-hsearch{position:relative;flex:1;display:flex;height:50px;min-width:0;max-width:760px;margin:0 auto}
+.bc-hsearch input{flex:1;min-width:0;border:1px solid #bdbdbd;border-right:0;padding:0 16px;font-size:17px;border-radius:5px 0 0 5px;outline:none;color:#222;background:#fff}
+.bc-hsearch input::placeholder{color:#8a8a8a}
+.bc-hsearch button{width:62px;flex:none;border:0;background:#8b9a7c;color:#fff;cursor:pointer;border-radius:0 5px 5px 0;display:flex;align-items:center;justify-content:center}
+.bc-hsearch button svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round}
+.bc-icons{display:flex;align-items:center;gap:26px;flex:none;margin-left:auto;white-space:nowrap}
+.bc-usd{font-size:15px;color:#222;display:flex;align-items:center;gap:6px}
+.bc-usd .flag{font-size:19px;line-height:1}
+.bc-icon{display:flex;align-items:center;gap:7px;color:#222;text-decoration:none;font-size:15px;position:relative}
+.bc-icon svg{width:23px;height:23px;stroke:#222;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.bc-cart{background:#f79412;border-radius:12px;width:46px;height:46px;justify-content:center}
+.bc-cart svg{stroke:#fff;width:26px;height:26px}
+.bc-cartqty{position:absolute;top:50%;right:-9px;transform:translateY(-50%);background:#fff;color:#222;border:2px solid #ddd;border-radius:999px;min-width:24px;height:24px;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.bc-nav{min-height:60px;display:flex;align-items:center;gap:30px;padding:7px 28px;background:#f2f2f2;overflow:visible;flex-wrap:wrap;white-space:nowrap;font-size:16px}
+.bc-nav::-webkit-scrollbar{display:none}
+.bc-nav:has(details[open]){overflow:visible}
+/* All Categories must always work (Mike Dec 29 8:02 PM, same fix
+   as product page): header above results/brand row, open dropdown
+   never clipped by nav horizontal scroll, links full rows. */
+.bc-header{position:relative;z-index:1000}
+.bc-nav.bc-cat-open{overflow:visible}
+.bc-header details div{z-index:1001}
+.bc-header details div a{display:block;padding:4px 2px}
+.bc-nav a{color:#222;text-decoration:none}
+.bc-all{background:#8b9a7c;color:#fff!important;padding:14px 26px;border-radius:999px;display:inline-flex;align-items:center;gap:10px;font-weight:600}
+.bc-all .chev{font-size:13px}
+/* Baby Registry same orange pill as Book a Consult (Mike Dec 29 11:34 AM; was tan/greyed rectangle) */
+.bc-registry,.bc-pill{background:#F18500;color:#fff!important;padding:8px 18px;border-radius:999px;font-size:15px}
+.bc-stars{margin-left:auto;color:#222;font-size:15px;display:flex;align-items:center;gap:7px}
+.bc-stars .st{color:#f79412;letter-spacing:2px;font-size:17px}
+.bc-trust{display:flex;align-items:center;gap:0;padding:9px 28px;background:#fff;border-bottom:1px solid #eee;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.bc-trust::-webkit-scrollbar{display:none}
+.bc-trust .t{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.02em;line-height:1.25;padding:0 18px;border-right:1px solid #e3e3e3;text-transform:uppercase}
+.bc-trust .t:first-child{padding-left:0}
+.bc-trust .ck{color:#58b368;font-size:19px;font-weight:900}
+.bc-trust .links{margin-left:auto;display:flex;gap:24px;padding-left:24px}
+.bc-trust .links a{color:#222;font-size:14px;font-weight:700;text-decoration:underline}
+.bc-header details{position:relative}
+.bc-header details summary{list-style:none;cursor:pointer}
+.bc-header details summary::-webkit-details-marker{display:none}
+.bc-header details div{position:absolute;top:56px;left:0;background:#fff;border:1px solid #ddd;padding:14px;display:grid;gap:11px;z-index:40;min-width:270px;box-shadow:0 14px 34px rgba(0,0,0,.14);max-height:70vh;overflow:auto;font-size:15px}
+.bc-header details div a{color:#222;text-decoration:none}
+@media(max-width:1100px){.bc-icon span{display:none}.bc-usd{display:none}.bc-icons{gap:18px}.bc-trust .links{display:none}}
+@media(max-width:800px){
+ .bc-top{flex-wrap:wrap;gap:10px;padding:8px 14px}
+ .bc-burger{display:block}.bc-brandlogo img{height:50px;max-width:240px}
+ .bc-hsearch{flex-basis:100%;order:3;max-width:none;height:46px}
+ /* Mobile menu = COMPACT overlay panel (Mike Dec 30 5:35 +
+    5:44 AM screenshots: open menu was a huge in-flow grey
+    block pushing trust row + product down the page, pills
+    stacked one per row). White panel anchored directly under
+    the logo/search bar (--bc-nav-top set by the early script
+    to .bc-top height; fallback 100% = under trust row, still
+    overlay), 2-column grid so Brands/Our stores, Customer
+    service/stars and the orange pills share rows — about
+    half the old height. Page behind it never moves; panel
+    scrolls inside itself. Product imports this CSS verbatim
+    = identical menu. !important so no later rule can put it
+    back in flow. */
+ .bc-nav{display:none!important;position:absolute!important;top:var(--bc-nav-top,100%);left:0;right:0;z-index:1002;white-space:normal;overflow-y:auto;-webkit-overflow-scrolling:touch;max-height:min(72dvh,560px);padding:10px 14px 12px;background:#fff;border-top:1px solid #eee;border-bottom:1px solid #e3e3e3;border-radius:0 0 16px 16px;box-shadow:0 22px 36px rgba(0,0,0,.22);min-height:0}
+ .bc-nav.bc-open{display:grid!important;grid-template-columns:1fr 1fr;column-gap:10px;row-gap:8px;align-items:center}
+ .bc-nav details{grid-column:1/-1;order:0;width:100%}
+ .bc-nav .bc-all{width:100%;box-sizing:border-box;justify-content:space-between;padding:11px 16px}
+ .bc-nav>a:not(.bc-registry):not(.bc-pill){order:1;padding:9px 2px;border-bottom:1px solid #f0f0f0;font-weight:600;font-size:15px}
+ .bc-nav .bc-stars{order:2;margin:0;justify-self:center;font-size:14px}
+ .bc-nav .bc-registry,.bc-nav .bc-pill{order:3;margin:0;padding:9px 6px;text-align:center;font-size:14px;white-space:nowrap}
+ .bc-nav .bc-pill:last-of-type{grid-column:1/-1}
+ .bc-header details div{position:static;box-shadow:none;border:0;padding:6px 0 4px 14px;max-height:none;min-width:0}
+ .bc-header details div a{padding:7px 2px}
+ .bc-trust{padding:8px 14px}.bc-trust .t{padding:0 12px;font-size:11px}}
+
+/* All Categories / menu must always work (Mike Dec 29 7:57 PM:
+   categories not working on product page): header sits above
+   the sticky gallery/tiles, the open dropdown is never clipped
+   by the nav's horizontal scroll, and its links are full rows. */
+.bc-header{position:relative;z-index:1000}
+.bc-nav.bc-cat-open{overflow:visible}
+.bc-header details div{z-index:1001}
+.bc-header details div a{display:block;padding:4px 2px}
+.bc-header details summary{cursor:pointer}
+.wrap{max-width:1400px;margin:0 auto;padding:10px 28px 50px}
+.crumbs{color:#777;font-size:14px;margin:8px 0 18px}.crumbs a{color:#555;text-decoration:none}.crumbs a:hover{text-decoration:underline}
+.main{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.gallery{position:sticky;top:16px;min-width:0}.main>*{min-width:0}
+.big{position:relative;background:#f7f7f7;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden;min-height:320px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;outline:none}
+.big:focus-visible{box-shadow:0 0 0 3px #222 inset}
+.big.dragging{cursor:grabbing}
+.big img{width:100%;height:auto;display:block;object-fit:contain;padding:18px;transition:transform .18s ease;will-change:transform}
+.big.dragging img{transition:none}
+.garrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;border:1px solid rgba(0,0,0,.12);border-radius:50%;background:rgba(255,255,255,.92);color:#222;font-size:30px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.14);font-family:inherit;padding:0 0 3px}
+.garrow:hover{background:#fff;border-color:#222}
+.gprev{left:12px}.gnext{right:12px}
+.gcount{position:absolute;top:12px;right:12px;z-index:2;background:rgba(34,34,34,.72);color:#fff;border-radius:999px;padding:4px 10px;font-size:13px;font-weight:800}
+.gdots{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:2;display:flex;gap:7px;align-items:center;background:rgba(255,255,255,.82);border-radius:999px;padding:7px 10px;box-shadow:0 2px 10px rgba(0,0,0,.10)}
+.gdots button{width:9px;height:9px;border:0;border-radius:50%;background:#bbb;padding:0;cursor:pointer}
+.gdots button.on{background:#222;transform:scale(1.25)}
+.big.single .garrow,.big.single .gcount,.big.single .gdots{display:none}
+@media(max-width:640px){.garrow{width:40px;height:40px}.gprev{left:8px}.gnext{right:8px}}
+.thumbs{display:flex;gap:10px;overflow-x:auto;padding:12px 2px;scrollbar-width:thin}
+.thumbs button{flex:none;width:82px;height:82px;border:1px solid #ddd;border-radius:10px;background:#f7f7f7;padding:4px;cursor:pointer}
+.thumbs button.on{border-color:#222;outline:2px solid #222;outline-offset:-2px}
+.thumbs img{width:100%;height:100%;object-fit:contain}
+.brandlogo{height:64px;max-width:260px;object-fit:contain;object-position:left}
+.brandtext{font-size:15px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#777}
+h1{font-size:36px;line-height:1.15;margin:8px 0 6px}
+.sku{color:#777;font-size:14px;font-weight:700;letter-spacing:.02em;margin:6px 0 2px;min-height:18px}
+.sku:empty{display:none}
+.price{font-size:34px;font-weight:900;color:#000;margin:18px 0 8px}
+.stock{display:none;gap:8px;align-items:center;font-weight:800;border-radius:999px;padding:7px 14px;font-size:14px}
+.stock.show{display:inline-flex}
+.stock::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor}
+.stock.in{background:#e6f4ea;color:#137333}.stock.back{background:#fef7e0;color:#b06000}.stock.out{background:#fce8e6;color:#a50e0e}
+/* Qty aligned under "Come" (Mike Dec 29 7:56 PM, same as
+   search): pill padding-left 14px + dot 9px + gap 8px = 31px. */
+.stockqty{color:#137333;font-weight:800;font-size:15px;margin-top:6px;padding-left:31px}
+.stockqty:empty{display:none}
+.colorline{font-size:17px;margin:22px 0 10px}.colorline b{font-weight:800}
+.tiles{display:flex;gap:12px;flex-wrap:wrap}
+.tile{position:relative;width:104px;border:1px solid #ddd;border-radius:12px;background:#fff;padding:6px;cursor:pointer;text-align:center;font-size:13px;font-weight:700;line-height:1.25;font-family:inherit;color:#222}
+.tile img{width:100%;height:76px;object-fit:contain;background:#f7f7f7;border-radius:8px}
+.tile.on{border-color:#222;outline:2px solid #222;outline-offset:-2px}
+.tiles.pickcolor .tile{border-color:#F18500;outline:2px solid #F18500;outline-offset:-2px}
+/* Hover/focus a variation tile shows its color name (Mike
+   Dec 29 2026); tile itself stays image + price, tap selects,
+   Color line above still shows the selected color. */
+.tile::after{content:attr(data-color);position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%) translateY(4px);z-index:30;width:max-content;max-width:190px;background:#222;color:#fff;font-size:13px;font-weight:800;line-height:1.3;padding:7px 11px;border-radius:9px;box-shadow:0 6px 18px rgba(0,0,0,.25);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s,transform .15s,visibility .15s}
+.tile:hover::after,.tile:focus-visible::after{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.tile:focus-visible{outline:2px solid #222;outline-offset:2px}
+@media(max-width:900px){.tile::after{max-width:150px}
+.tile:nth-child(3n+1)::after{left:0;transform:translateY(4px)}
+.tile:nth-child(3n)::after{left:auto;right:0;transform:translateY(4px)}
+.tile:nth-child(3n+1):hover::after,.tile:nth-child(3n+1):focus-visible::after,.tile:nth-child(3n):hover::after,.tile:nth-child(3n):focus-visible::after{transform:translateY(0)}}
+.tile .tp{display:block;margin-top:4px;color:#000}
+.buyrow{display:flex;gap:12px;margin:26px 0 12px;align-items:stretch}
+.qty{display:flex;align-items:center;border:1px solid #bbb;border-radius:999px;overflow:hidden}
+.qty button{width:44px;height:100%;min-height:54px;border:0;background:#fff;font-size:22px;cursor:pointer}
+.qty input{width:44px;border:0;text-align:center;font-size:17px;font-weight:800;outline:none}
+.addcart{flex:1;background:#F18500;color:#000;border:0;border-radius:999px;padding:17px;font-size:18px;font-weight:900;cursor:pointer;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center}
+.addcart:hover{background:#d97700}
+.registry{display:block;background:#ffd6e7;color:#222;border-radius:999px;padding:16px;font-size:17px;font-weight:900;text-align:center;text-decoration:none;margin-bottom:14px}
+.pm{position:relative;overflow:hidden;border:1px solid #f3d9b8;border-radius:16px;padding:20px 18px 18px;margin:14px 0;background:linear-gradient(135deg,#fff8ec,#fff 62%);box-shadow:0 2px 10px rgba(241,133,0,.08)}
+.pm::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,#f6a8c1 0 25%,#8ecae6 25% 50%,#ffe08a 50% 75%,#a8dcc0 75% 100%)}
+.pm-head{display:flex;align-items:center;gap:12px}
+.pm-ic{flex:none;width:44px;height:44px;border-radius:50%;background:#F18500;color:#000;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900}
+.pm h3{margin:0;font-size:19px;line-height:1.2}
+.pm-sub{margin:2px 0 0;color:#8a6d3b;font-size:13px;font-weight:700}
+.pm p{margin:12px 0;color:#444;line-height:1.5}
+.pm a{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid #F18500;color:#000;font-weight:900;text-decoration:none;border-radius:999px;padding:11px 20px}
+.pm a:hover{background:#F18500;color:#000}
+.perks{display:grid;gap:10px;margin:18px 0}
+.perk{display:flex;gap:12px;background:#f7f7f2;border-radius:12px;padding:14px;line-height:1.4}
+.perk .ic{font-size:22px}
+.actrow{display:flex;gap:10px;flex-wrap:wrap;margin:2px 0 14px}
+.actrow a,.actrow button{flex:1;min-width:110px;background:#fff;border:1px solid #ddd;border-radius:999px;padding:11px 10px;font-size:15px;font-weight:800;color:#222;text-decoration:none;text-align:center;cursor:pointer;font-family:inherit}
+.actrow a:hover,.actrow button:hover{border-color:#222}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.svcbox{border-radius:14px;padding:20px 16px;text-align:center}
+.svcbox h3{margin:0 0 8px;font-size:17px;line-height:1.3}
+.svcbox p{margin:0;color:#555;line-height:1.5;font-size:15px}
+.svc-store{background:#eef8f0;border:1px solid #9fd3ae}
+.svc-delivery{background:#eaf2fb;border:1px solid #b9d2ef}
+.svc-btns{display:flex;gap:10px;margin-top:16px}
+.svc-btns a{flex:1;border-radius:10px;padding:13px 8px;font-size:16px;font-weight:900;text-decoration:none}
+.svc-call{background:#159947;color:#fff}
+.svc-text{background:#fff;color:#159947;border:1.5px solid #159947}
+.svc-ic{width:54px;height:54px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
+.svc-ic svg{width:32px;height:32px;fill:#1d6fd1}
+@media(max-width:640px){.svc{grid-template-columns:1fr}}
+.sections{max-width:980px;margin:54px auto 0}
+.sections h2{font-size:28px;border-bottom:2px solid #eee;padding-bottom:10px}
+.sections p,.sections li{line-height:1.65;font-size:16px}
+.sections img{max-width:100%;height:auto}
+.specs{width:100%;border-collapse:collapse}.specs td{border-bottom:1px solid #eee;padding:12px 8px;vertical-align:top}.specs td:first-child{font-weight:800;width:38%}
+.related{margin-top:60px}.related h2{font-size:28px}
+/* Equal-height cards (Mike Dec 29 7:52 PM photo: Natart titles
+   1 vs 2 lines left price/buttons uneven): every card in a row
+   stretches to the tallest, price+stock pin above the buttons,
+   Add to Cart / Registry align at the very bottom. */
+.relgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:stretch}
+.rel{text-decoration:none;color:#222}
+.relgrid>.rel{display:flex;flex-direction:column;height:100%}
+.acc-card>a.rel{flex:1;display:flex;flex-direction:column}
+.rel .ri{background:#f7f7f7;border-radius:12px;aspect-ratio:6/5;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none}
+.rel img{width:100%;height:100%;object-fit:contain;padding:12px}.rel b{display:block;margin:10px 0 4px;line-height:1.35}.rel .rp{font-weight:900;font-size:19px;color:#000;margin-top:auto;padding-top:4px}
+.rel .rs{display:inline-block;align-self:flex-start;font-size:12px;font-weight:800;border-radius:999px;padding:3px 9px;margin-top:5px}
+.rel .rs-none{visibility:hidden}
+.rel .rs.in{background:#e6f4ea;color:#137333}.rel .rs.back{background:#fef7e0;color:#b06000}.rel .rs.out{background:#fce8e6;color:#a50e0e}
+/* Accessory card buttons (Mike Dec 29 2026): Add to Cart orange
+   / black text + Add to Registry pastel pink, same as buy box. */
+.accbtns{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:10px}
+.accbtns a{display:block;border-radius:999px;padding:11px 10px;font-size:14px;font-weight:900;text-align:center;text-decoration:none;color:#000}
+.accbtns .acc-cart{background:#F18500}
+.accbtns .acc-reg{background:#ffd6e7;color:#222}
+.accbtns a[aria-busy="true"]{opacity:.65}
+.state{max-width:760px;margin:70px auto;text-align:center;padding:0 20px}
+/* Instant skeleton (Mike Dec 29 7:51 PM): product-shaped grey
+   blocks paint immediately while the lite catalog loads — no
+   blank "Loading" page. */
+.skel{pointer-events:none}
+.skel .sk{background:linear-gradient(100deg,#eee 40%,#f7f7f7 50%,#eee 60%);background-size:200% 100%;animation:skpulse 1.2s ease-in-out infinite;border-radius:12px}
+@keyframes skpulse{0%{background-position:120% 0}100%{background-position:-80% 0}}
+@media(prefers-reduced-motion:reduce){.skel .sk{animation:none}}
+.skel-img{aspect-ratio:6/5;border-radius:14px}
+.skel-logo{width:180px;height:44px;margin-bottom:14px}
+.skel-title{height:34px;margin:8px 0}.skel-title.short{width:62%}
+.skel-price{width:170px;height:38px;margin:20px 0 14px}
+.skel-btn{height:56px;border-radius:999px;margin:12px 0}
+.skel-line{height:16px;margin:10px 0}.skel-line.short{width:55%}
+.state h1{font-size:32px}.state p{color:#555;line-height:1.6}
+.state a.btn{display:inline-block;background:#F18500;color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:14px 28px;margin-top:14px}
+/* Exact mystrollers.com footer, IDENTICAL product + search
+   (Mike Dec 29 2026 8:24 PM): white, centered, real Lightspeed
+   payment logo row, then MyStrollers.com text block. No invented
+   link row / delivery line. simpleicons SVGs showed as alt-text
+   boxes on Mike's Mac, so all 9 logos are Lightspeed PNGs. */
+footer.sitefoot{background:#fff;border-top:1px solid #eee;margin-top:60px;padding:30px 20px 36px;text-align:center;color:#333;line-height:1.6;font-size:15px}
+footer.sitefoot .fpay{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center;margin:0 auto 22px}
+footer.sitefoot .fpay img{height:26px;width:auto;display:block}
+footer.sitefoot h4{margin:0 0 8px;font-size:17px;font-weight:800;color:#222}
+footer.sitefoot p{margin:4px 0}
+footer.sitefoot a{color:#333;text-decoration:none}
+footer.sitefoot a:hover{text-decoration:underline}
+.buynow{display:block;width:100%;background:#111;color:#fff;border:0;border-radius:999px;padding:16px;font-size:17px;font-weight:900;text-align:center;text-decoration:none;margin:0 0 12px;cursor:pointer;font-family:inherit}
+.buynow:hover{background:#333}
+.stickybar{display:none}
+/* Added toast small pill (Mike Dec 29 7:31 PM, same as search):
+   width:max-content stops the left:50% box wrapping into a tall
+   oval on mobile; bottom clears the sticky Add to Cart bar. */
+.carttoast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translate(-50%,12px);z-index:950;background:#137333;color:#fff;border-radius:26px;padding:10px 16px;font-size:14px;line-height:1.3;font-weight:900;box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:0;visibility:hidden;transition:.2s;display:flex;gap:10px;align-items:center;justify-content:center;text-align:center;width:max-content;max-width:min(92vw,430px);box-sizing:border-box}
+.carttoast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.carttoast span{min-width:0}
+.carttoast a{color:#fff;text-underline-offset:3px;white-space:nowrap;flex:none}
+@media(min-width:901px){.carttoast{bottom:24px}}
+.zoomov{position:fixed;inset:0;z-index:999;background:rgba(10,10,10,.96);display:none;align-items:center;justify-content:center;touch-action:none}
+.zoomov.open{display:flex}
+.zoomov img{max-width:100vw;max-height:100vh;object-fit:contain;will-change:transform;user-select:none;-webkit-user-select:none}
+.zoomx{position:absolute;top:14px;right:14px;z-index:2;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:26px;cursor:pointer}
+.zoomcount{position:absolute;top:22px;left:16px;color:#fff;font-weight:800;background:rgba(255,255,255,.18);border-radius:999px;padding:5px 12px}
+.zoomhint{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#ddd;font-size:14px;white-space:nowrap}
+.reviews{margin-top:60px}.reviews h2{font-size:28px}
+.revgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{border:1px solid #eee;border-radius:14px;padding:18px;line-height:1.55}
+.rev .stars{color:#f5a623;font-size:19px;letter-spacing:2px}
+.rev b{display:block;margin-top:10px}
+.revhead{font-size:19px;font-weight:900;margin:6px 0 16px}
+.revhead .stars{color:#f5a623}
+.bundle{margin-top:60px}.bundle h2{font-size:28px}
+.brow{display:flex;gap:14px;align-items:center;border:1px solid #eee;border-radius:14px;padding:12px;margin:10px 0}
+.brow img{width:84px;height:70px;object-fit:contain;background:#f7f7f7;border-radius:10px}
+.brow input{width:24px;height:24px;flex:none}
+.brow .bn{flex:1;line-height:1.4}.brow .bp{font-weight:900}
+.brow.dis{opacity:.55}
+.addall{background:#F18500;color:#000;border:0;border-radius:999px;padding:16px 30px;font-size:17px;font-weight:900;cursor:pointer;font-family:inherit}
+.addall:disabled{opacity:.5;cursor:default}
+.notify{display:none;border:1px solid #f3d9b8;background:#fff8ec;border-radius:14px;padding:16px;margin:14px 0}
+.notify.show{display:block}
+.notify h3{margin:0 0 6px}.notify p{margin:0 0 12px;color:#555;line-height:1.5}
+.notify .nrow{display:flex;gap:10px}
+.notify input{flex:1;min-width:0;border:1px solid #bbb;border-radius:999px;padding:13px 18px;font-size:16px}
+.notify button{background:#111;color:#fff;border:0;border-radius:999px;padding:13px 22px;font-weight:900;cursor:pointer;font-family:inherit}
+.notify .nmsg{margin-top:10px;font-weight:800}
+.svc-ship{font-weight:900;color:#222!important;font-size:16px!important}
+.svc-divider{border:0;border-top:1px solid #b9d2ef;margin:16px 8px}
+.svc-local{font-weight:900;color:#222!important}
+.svc-call{margin-top:10px!important}
+.svc-call a{color:#1d6fd1;font-weight:900;text-decoration:none}
+@media(max-width:900px){.revgrid{grid-template-columns:1fr}
+.stickybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:900;gap:12px;align-items:center;background:#fff;border-top:1px solid #e5e5e5;box-shadow:0 -4px 18px rgba(0,0,0,.10);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.stickybar img{width:52px;height:52px;object-fit:contain;background:#f7f7f7;border-radius:10px}
+.stickybar .sp{flex:1;min-width:0}.stickybar .sp b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stickybar .sp span{font-weight:900}
+.stickybar a{background:#F18500;color:#000;font-weight:900;text-decoration:none;border-radius:999px;padding:15px 22px;white-space:nowrap}
+body{padding-bottom:86px}}
+@media(max-width:900px){.main{grid-template-columns:1fr;gap:24px}.gallery{position:static}.wrap{padding:8px 16px 40px}h1{font-size:28px}.relgrid{grid-template-columns:repeat(2,1fr);gap:16px}.tile{width:calc(33.33% - 8px)}}
+</style></head><body>
+<header class="bc-header">
+<div class="bc-top"><button class="bc-burger" id="bc-burger" aria-label="Menu" aria-expanded="false">☰</button><a class="bc-brandlogo" href="https://www.mystrollers.com/"><img src="logo.png" alt="Baby Central MyStrollers"></a><form class="bc-hsearch" id="bc-hform" action="https://search.mystrollers.com/" method="get"><input id="bc-hq" name="q" type="search" placeholder="Search Here" aria-label="Search" autocomplete="off"><input id="bc-hp" type="text" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><button aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button><div id="suggest"></div></form>
+<div class="bc-icons"><span class="bc-usd">USD <span class="flag" aria-hidden="true">🇺🇸</span></span><a class="bc-icon" href="https://www.mystrollers.com/account/information/"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>My account</span></a><a class="bc-icon" href="https://www.mystrollers.com/account/wishlist/"><svg viewBox="0 0 24 24"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6 3.5 7 5.5 5 8 5c1.7 0 3.2.9 4 2.3C12.8 5.9 14.3 5 16 5c2.5 0 4.5 2 4.5 4.6 0 3.7-3.5 6.9-8.5 10.9z"/></svg><span>Wish List</span></a><a class="bc-icon bc-cart" href="https://www.mystrollers.com/cart/" aria-label="Cart"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M3 3h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.5-1.2L20 7H6"/></svg><b class="bc-cartqty">0</b></a></div></div>
+<nav class="bc-nav" id="bc-nav"><details><summary class="bc-all">All Categories <span class="chev">▾</span></summary><div><a href="https://www.mystrollers.com/shop-by-furniture-collections/">Shop By Furniture Collections</a><a href="https://www.mystrollers.com/shop-by-nursery-chairs/">Shop By Nursery Chairs</a><a href="https://www.mystrollers.com/single-stroller-collections/">Single Stroller Collections</a><a href="https://www.mystrollers.com/double-stroller-collections/">Double Stroller Collections</a><a href="https://www.mystrollers.com/strollers/">Strollers</a><a href="https://www.mystrollers.com/gear/car-seats/">Car Seats</a><a href="https://www.mystrollers.com/furniture/">Furniture</a><a href="https://www.mystrollers.com/nursery/">Nursery</a><a href="https://www.mystrollers.com/gear/">Gear</a><a href="https://www.mystrollers.com/feeding-nursing/">Feeding &amp; Nursing</a><a href="https://www.mystrollers.com/health-safety/">Health &amp; Safety</a><a href="https://www.mystrollers.com/toys/">Toys</a><a href="https://www.mystrollers.com/accessories/">Accessories</a><a href="https://www.mystrollers.com/clothing/">Clothing</a><a href="https://www.mystrollers.com/closeout-items/">Closeout Items</a><a href="https://www.mystrollers.com/shop-by-need/">Shop by Need</a><a href="https://www.mystrollers.com/brands/">Brands</a></div></details><a href="https://www.mystrollers.com/brands/">Brands</a><a href="https://www.mystrollers.com/service/stores/">Our stores</a><a href="https://www.mystrollers.com/service/">Customer service</a><a class="bc-registry" href="https://registry.mystrollers.com/">Baby Registry</a><a class="bc-pill" href="https://gift.mystrollers.com/">Gift Certificate</a><a class="bc-pill" href="https://www.mystrollers.com/appointments.html">Book a Consult</a><span class="bc-stars"><span class="st">★★★★★</span> 5.0/5</span></nav>
+<div class="bc-trust"><span class="t"><span class="ck">✓</span><span>All items are<br>brand new</span></span><span class="t"><span class="ck">✓</span><span>Authorized<br>dealer</span></span><span class="t"><span class="ck">✓</span><span>Free shipping<br>over $50*</span></span><span class="t"><span class="ck">✓</span><span>Visit our large<br>showroom</span></span><span class="links"><a href="https://www.mystrollers.com/shop-by-need/">Shop by Need</a><a href="https://www.mystrollers.com/service/stroller-buying-guide/">Stroller Buying Guide</a><a href="https://www.mystrollers.com/service/car-seat-buying-guide/">Car Seat Buying Guide</a><a href="https://www.mystrollers.com/service/travel-system-guide/">Travel System Guide</a><a href="https://www.mystrollers.com/service/stores/">Stores</a><a href="https://www.mystrollers.com/service/">Customer service</a></span></div></header>
+<main class="wrap" id="app" aria-busy="true"><div class="skel" aria-hidden="true"><div class="main"><section><div class="sk skel-img"></div></section><section><div class="sk skel-logo"></div><div class="sk skel-title"></div><div class="sk skel-title short"></div><div class="sk skel-price"></div><div class="sk skel-btn"></div><div class="sk skel-btn"></div><div class="sk skel-line"></div><div class="sk skel-line short"></div></section></div></div></main>
+<footer class="sitefoot"><div class="fpay" aria-label="We accept"><img src="https://cdn.shoplightspeed.com/assets/icon-payment-visa.png?2026-09-24" alt="Visa" loading="lazy"><img src="https://cdn.shoplightspeed.com/assets/icon-payment-mastercard.png?2026-09-24" alt="Mastercard" loading="lazy"><img src="https://cdn.shoplightspeed.com/assets/icon-payment-americanexpress.png?2026-09-24" alt="American Express" loading="lazy"><img src="https://cdn.shoplightspeed.com/assets/icon-payment-discover.png?2026-09-24" alt="Discover" loading="lazy"><img src="https://cdn.shoplightspeed.com/assets/icon-payment-creditcard.png?2026-09-24" alt="Credit Card" loading="lazy"><img src="https://cdn.shoplightspeed.com/assets/icon-payment-digitalwallet.png?2026-09-24" alt="Digital Wallet" loading="lazy"><img src="https://cdn.shoplightspeed.com/assets/icon-payment-paypalcp.png?2026-09-24" alt="PayPal" loading="lazy"><img src="https://cdn.shoplightspeed.com/assets/icon-payment-paypallater.png?2026-09-24" alt="PayPal Pay Later" loading="lazy"><img src="https://cdn.shoplightspeed.com/assets/icon-payment-venmo.png?2026-09-24" alt="Venmo" loading="lazy"></div><h4>MyStrollers.com</h4><p>MyStrollers.com is a pioneering retailer of Baby Items located in Brooklyn, New York Since 2005</p><p>2436 McDonald Ave, Brooklyn, NY 11223, United States, Toll Free 1-877-660-2229, <a href="mailto:support@mystrollers.com">support@mystrollers.com</a></p></footer>
+<script>
+/*PRODUCT-CORE-START*/
+// Own product page (Mike Dec 29 2026, sample approved): every
+// catalog product at product.mystrollers.com/<slug>.html — same
+// slug as mystrollers.com. Catalog baked hourly from the feed
+// into catalog.json; variants + true stock live from the same
+// backend search uses (search-variant-resolve + search-config).
+// Add to Cart = old Lightspeed cart, exact variant only, never
+// a guessed color. Registry = incoming-product flow, shown color.
+const BC_API="https://sywoefzcfpeazlfdgltk.supabase.co/functions/v1/gift-money";
+const BUILT_AT="2026-12-30T14:20:27.509143+00:00";
+const BRAND_LOGOS={"7am":"https://cdn.shoplightspeed.com/shops/608968/files/6491220/280x180x2/7-am.jpg","adenanais":"https://cdn.shoplightspeed.com/shops/608968/files/13810812/280x180x2/aden-anais.jpg","albialma":"https://cdn.shoplightspeed.com/shops/608968/files/59398718/280x180x2/albi-alma.jpg","americanbaby":"https://cdn.shoplightspeed.com/shops/608968/files/6491662/280x180x2/american-baby.jpg","avent":"https://cdn.shoplightspeed.com/shops/608968/files/6491780/280x180x2/avent.jpg","babybjorn":"https://cdn.shoplightspeed.com/shops/608968/files/6491810/280x180x2/baby-bjorn.jpg","babybrezza":"https://cdn.shoplightspeed.com/shops/608968/files/22668362/280x180x2/baby-brezza.jpg","babycentral":"https://cdn.shoplightspeed.com/shops/608968/files/60049621/280x180x2/baby-central.jpg","babydelight":"https://cdn.shoplightspeed.com/shops/608968/files/19557541/280x180x2/baby-delight.jpg","babyfrr":"https://cdn.shoplightspeed.com/shops/608968/files/19759046/280x180x2/baby-frr.jpg","babyhome":"https://cdn.shoplightspeed.com/shops/608968/files/6653945/280x180x2/baby-home.jpg","babyjogger":"https://cdn.shoplightspeed.com/shops/608968/files/6491866/280x180x2/baby-jogger.jpg","babyletto":"https://cdn.shoplightspeed.com/shops/608968/files/41924193/280x180x2/baby-letto.jpg","babyshusher":"https://cdn.shoplightspeed.com/shops/608968/files/45361946/280x180x2/baby-shusher.jpg","babyark":"https://cdn.shoplightspeed.com/shops/608968/files/64093966/280x180x2/babyark.jpg","babymoov":"https://cdn.shoplightspeed.com/shops/608968/files/6653952/280x180x2/babymoov.jpg","bambini":"https://cdn.shoplightspeed.com/shops/608968/files/23541557/280x180x2/bambini.jpg","bbluv":"https://cdn.shoplightspeed.com/shops/608968/files/19558159/280x180x2/bbluv.jpg","beaba":"https://cdn.shoplightspeed.com/shops/608968/files/6492671/280x180x2/beaba.jpg","bebeaulait":"https://cdn.shoplightspeed.com/shops/608968/files/6653969/280x180x2/bebe-au-lait.jpg","becobabycarrier":"https://cdn.shoplightspeed.com/shops/608968/files/6654009/280x180x2/beco-baby-carrier.jpg","bedgear":"https://cdn.shoplightspeed.com/shops/608968/files/6492741/280x180x2/bed-gear.jpg","bestchairs":"https://cdn.shoplightspeed.com/shops/608968/files/6492743/280x180x2/best-chairs.jpg","bibs":"https://cdn.shoplightspeed.com/shops/608968/files/45361928/280x180x2/bibs.jpg","bigoshi":"https://cdn.shoplightspeed.com/shops/608968/files/21189189/280x180x2/big-oshi.jpg","bigjigstoys":"https://cdn.shoplightspeed.com/shops/608968/files/13810367/280x180x2/bigjigs-toys.jpg","bob":"https://cdn.shoplightspeed.com/shops/608968/files/24877368/280x180x2/bob.jpg","boon":"https://cdn.shoplightspeed.com/shops/608968/files/6492733/280x180x2/boon.jpg","boppy":"https://cdn.shoplightspeed.com/shops/608968/files/6653892/280x180x2/boppy.jpg","breathablebaby":"https://cdn.shoplightspeed.com/shops/608968/files/19759435/280x180x2/breathable-baby.jpg","britax":"https://cdn.shoplightspeed.com/shops/608968/files/6492758/280x180x2/britax.jpg","bugaboo":"https://cdn.shoplightspeed.com/shops/608968/files/6492790/280x180x2/bugaboo.jpg","buggygear":"https://cdn.shoplightspeed.com/shops/608968/files/6492797/280x180x2/buggy-gear.jpg","bumbleride":"https://cdn.shoplightspeed.com/shops/608968/files/6492800/280x180x2/bumbleride.jpg","bumbo":"https://cdn.shoplightspeed.com/shops/608968/files/39149369/280x180x2/bumbo.jpg","bundleofdreams":"https://cdn.shoplightspeed.com/shops/608968/files/19981138/280x180x2/bundle-of-dreams.jpg","camilmondodelbambino":"https://cdn.shoplightspeed.com/shops/608968/files/57455556/280x180x2/cam-il-mondo-del-bambino.jpg","charliecrane":"https://cdn.shoplightspeed.com/shops/608968/files/62542524/280x180x2/charlie-crane.jpg","chicco":"https://cdn.shoplightspeed.com/shops/608968/files/6492803/280x180x2/chicco.jpg","clek":"https://cdn.shoplightspeed.com/shops/608968/files/6492807/280x180x2/clek.jpg","cocovillage":"https://cdn.shoplightspeed.com/shops/608968/files/72044694/280x180x2/coco-village.jpg","comfycubs":"https://cdn.shoplightspeed.com/shops/608968/files/59282236/280x180x2/comfy-cubs.jpg","comotomo":"https://cdn.shoplightspeed.com/shops/608968/files/22566522/280x180x2/comotomo.jpg","cuddlebarn":"https://cdn.shoplightspeed.com/shops/608968/files/6513047/280x180x2/cuddle-barn.jpg","cybex":"https://cdn.shoplightspeed.com/shops/608968/files/6513046/280x180x2/cybex.jpg","dadada":"https://cdn.shoplightspeed.com/shops/608968/files/66351290/280x180x2/dadada.jpg","dekor":"https://cdn.shoplightspeed.com/shops/608968/files/6513053/280x180x2/dekor.jpg","dikang":"https://cdn.shoplightspeed.com/shops/608968/files/27350031/280x180x2/dikang.jpg","diono":"https://cdn.shoplightspeed.com/shops/608968/files/15944962/280x180x2/diono.jpg","doona":"https://cdn.shoplightspeed.com/shops/608968/files/6492085/280x180x2/doona.jpg","drbrown":"https://cdn.shoplightspeed.com/shops/608968/files/6513038/280x180x2/dr-brown.jpg","drtalbots":"https://cdn.shoplightspeed.com/shops/608968/files/64093978/280x180x2/dr-talbots.jpg","dreamonme":"https://cdn.shoplightspeed.com/shops/608968/files/39149188/280x180x2/dream-on-me.jpg","ergobaby":"https://cdn.shoplightspeed.com/shops/608968/files/6649029/280x180x2/ergobaby.jpg","fatbraintoy":"https://cdn.shoplightspeed.com/shops/608968/files/6649024/280x180x2/fat-brain-toy.jpg","firstessentials":"https://cdn.shoplightspeed.com/shops/608968/files/44582990/280x180x2/first-essentials.jpg","fisherprice":"https://cdn.shoplightspeed.com/shops/608968/files/19862683/280x180x2/fisher-price.jpg","fizzybaby":"https://cdn.shoplightspeed.com/shops/608968/files/21545581/280x180x2/fizzy-baby.jpg","funflex":"https://cdn.shoplightspeed.com/shops/608968/files/6513041/280x180x2/funflex.jpg","greensprouts":"https://cdn.shoplightspeed.com/shops/608968/files/23541501/280x180x2/green-sprouts.jpg","halo":"https://cdn.shoplightspeed.com/shops/608968/files/6513043/280x180x2/halo.jpg","hubbleconnected":"https://cdn.shoplightspeed.com/shops/608968/files/57455570/280x180x2/hubble-connected.jpg","hushcribs":"https://cdn.shoplightspeed.com/shops/608968/files/67062887/280x180x2/hush-cribs.jpg","icandy":"https://cdn.shoplightspeed.com/shops/608968/files/6654039/280x180x2/i-candy.jpg","inglesina":"https://cdn.shoplightspeed.com/shops/608968/files/6513045/280x180x2/inglesina.jpg","jjcolecollections":"https://cdn.shoplightspeed.com/shops/608968/files/6513023/280x180x2/jj-cole-collections.jpg","joolz":"https://cdn.shoplightspeed.com/shops/608968/files/6643160/280x180x2/joolz.jpg","joon":"https://cdn.shoplightspeed.com/shops/608968/files/59810839/280x180x2/joon.jpg","kaloo":"https://cdn.shoplightspeed.com/shops/608968/files/6513024/280x180x2/kaloo.jpg","keababies":"https://cdn.shoplightspeed.com/shops/608968/files/27757545/280x180x2/kea-babies.jpg","keekaroo":"https://cdn.shoplightspeed.com/shops/608968/files/53625787/280x180x2/keekaroo.jpg","kidco":"https://cdn.shoplightspeed.com/shops/608968/files/20807112/280x180x2/kidco.jpg","lamaze":"https://cdn.shoplightspeed.com/shops/608968/files/6653867/280x180x2/lamaze.jpg","lascal":"https://cdn.shoplightspeed.com/shops/608968/files/6513027/280x180x2/lascal.jpg","lilliputiens":"https://cdn.shoplightspeed.com/shops/608968/files/75679015/280x180x2/lilliputiens.jpg","livingtextile":"https://cdn.shoplightspeed.com/shops/608968/files/52317147/280x180x2/living-textile.jpg","lovetodream":"https://cdn.shoplightspeed.com/shops/608968/files/64093987/280x180x2/love-to-dream.jpg","lullabyearth":"https://cdn.shoplightspeed.com/shops/608968/files/6513033/280x180x2/lullaby-earth.jpg","maisonchic":"https://cdn.shoplightspeed.com/shops/608968/files/52317043/280x180x2/maison-chic.jpg","mam":"https://cdn.shoplightspeed.com/shops/608968/files/6513034/280x180x2/mam.jpg","mamasandpapas":"https://cdn.shoplightspeed.com/shops/608968/files/6785083/280x180x2/mamas-and-papas.jpg","marymeyer":"https://cdn.shoplightspeed.com/shops/608968/files/42149357/280x180x2/mary-meyer.jpg","maxicosi":"https://cdn.shoplightspeed.com/shops/608968/files/6513015/280x180x2/maxi-cosi.jpg","medela":"https://cdn.shoplightspeed.com/shops/608968/files/6513016/280x180x2/medela.jpg","melissaanddoug":"https://cdn.shoplightspeed.com/shops/608968/files/6492415/280x180x2/melissa-and-doug.jpg","melojuvenile":"https://cdn.shoplightspeed.com/shops/608968/files/33098892/280x180x2/melo-juvenile.jpg","memoi":"https://cdn.shoplightspeed.com/shops/608968/files/59398906/280x180x2/memoi.jpg","micro":"https://cdn.shoplightspeed.com/shops/608968/files/62285877/280x180x2/micro.jpg","mimakids":"https://cdn.shoplightspeed.com/shops/608968/files/6513020/280x180x2/mima-kids.jpg","monami":"https://cdn.shoplightspeed.com/shops/608968/files/39148515/280x180x2/mon-ami.jpg","monogrambynamesake":"https://cdn.shoplightspeed.com/shops/608968/files/61689332/280x180x2/monogram-by-namesake.jpg","moonlightslumber":"https://cdn.shoplightspeed.com/shops/608968/files/6513021/280x180x2/moonlight-slumber.jpg","mountainbuggy":"https://cdn.shoplightspeed.com/shops/608968/files/6513060/280x180x2/mountain-buggy.jpg","mutsy":"https://cdn.shoplightspeed.com/shops/608968/files/6513022/280x180x2/mutsy.jpg","namesake":"https://cdn.shoplightspeed.com/shops/608968/files/54795568/280x180x2/namesake.jpg","nanit":"https://cdn.shoplightspeed.com/shops/608968/files/28494037/280x180x2/nanit.jpg","natartjuvenile":"natart-logo.webp","natart":"natart-logo.webp","nattou":"https://cdn.shoplightspeed.com/shops/608968/files/59810906/280x180x2/nattou.jpg","naturalmat":"https://cdn.shoplightspeed.com/shops/608968/files/6655784/280x180x2/natural-mat.jpg","naturepedic":"https://cdn.shoplightspeed.com/shops/608968/files/6512994/280x180x2/naturepedic.jpg","nestjuvenile":"https://cdn.shoplightspeed.com/shops/608968/files/6492323/280x180x2/nest-juvenile.jpg","nest":"https://cdn.shoplightspeed.com/shops/608968/files/6492323/280x180x2/nest-juvenile.jpg","norani":"https://cdn.shoplightspeed.com/shops/608968/files/57455604/280x180x2/norani.jpg","nurseryworks":"https://cdn.shoplightspeed.com/shops/608968/files/6513005/280x180x2/nursery-works.jpg","oeuf":"https://cdn.shoplightspeed.com/shops/608968/files/6513012/280x180x2/oeuf.jpg","oilo":"https://cdn.shoplightspeed.com/shops/608968/files/52541100/280x180x2/oilo.jpg","orbelle":"https://cdn.shoplightspeed.com/shops/608968/files/21189065/280x180x2/orbelle.jpg","palifurniture":"https://cdn.shoplightspeed.com/shops/608968/files/6492185/280x180x2/pali-furniture.jpg","pegperego":"https://cdn.shoplightspeed.com/shops/608968/files/29916789/280x180x2/peg-perego.jpg","playtots":"https://cdn.shoplightspeed.com/shops/608968/files/6512992/280x180x2/play-tots.jpg","primobaby":"https://cdn.shoplightspeed.com/shops/608968/files/6513063/280x180x2/primo-baby.jpg","princelionheart":"https://cdn.shoplightspeed.com/shops/608968/files/6513085/280x180x2/prince-lionheart.jpg","qdos":"https://cdn.shoplightspeed.com/shops/608968/files/6652236/280x180x2/qdos.jpg","romer":"https://cdn.shoplightspeed.com/shops/608968/files/68319598/280x180x2/romer.jpg","rominafurniture":"https://cdn.shoplightspeed.com/shops/608968/files/48371099/280x180x2/romina-furniture.jpg","rookiehumans":"https://cdn.shoplightspeed.com/shops/608968/files/19758991/280x180x2/rookie-humans.jpg","royalmark":"https://cdn.shoplightspeed.com/shops/608968/files/44581383/280x180x2/royal-mark.jpg","sashaskiddieproducts":"https://cdn.shoplightspeed.com/shops/608968/files/19759222/280x180x2/sashas-kiddie-products.jpg","sassy":"https://cdn.shoplightspeed.com/shops/608968/files/19560337/280x180x2/sassy.jpg","schylling":"https://cdn.shoplightspeed.com/shops/608968/files/15944938/280x180x2/schylling.jpg","sillybillyz":"https://cdn.shoplightspeed.com/shops/608968/files/6492108/280x180x2/silly-billyz.jpg","silvafurniture":"https://cdn.shoplightspeed.com/shops/608968/files/64093991/280x180x2/silva-furniture.jpg","silvercross":"https://cdn.shoplightspeed.com/shops/608968/files/6513132/280x180x2/silver-cross.jpg","skiphop":"https://cdn.shoplightspeed.com/shops/608968/files/6513133/280x180x2/skip-hop.jpg","snuz":"https://cdn.shoplightspeed.com/shops/608968/files/67593275/280x180x2/snuz.jpg","sorelle":"https://cdn.shoplightspeed.com/shops/608968/files/21189056/280x180x2/sorelle.jpg","squishable":"https://cdn.shoplightspeed.com/shops/608968/files/23848304/280x180x2/squishable.jpg","stokke":"https://cdn.shoplightspeed.com/shops/608968/files/6512956/280x180x2/stokke.jpg","strollair":"https://cdn.shoplightspeed.com/shops/608968/files/6670203/280x180x2/stroll-air.jpg","sugarmaple":"https://cdn.shoplightspeed.com/shops/608968/files/39148949/280x180x2/sugar-maple.jpg","summer":"https://cdn.shoplightspeed.com/shops/608968/files/19716213/280x180x2/summer.jpg","sunshine":"https://cdn.shoplightspeed.com/shops/608968/files/52317528/280x180x2/sunshine.jpg","thebarringtoncollection":"https://cdn.shoplightspeed.com/shops/608968/files/63664167/280x180x2/the-barrington-collection.jpg","thefirstyears":"https://cdn.shoplightspeed.com/shops/608968/files/19715102/280x180x2/the-first-years.jpg","themommyhook":"https://cdn.shoplightspeed.com/shops/608968/files/6512957/280x180x2/the-mommy-hook.jpg","thule":"https://cdn.shoplightspeed.com/shops/608968/files/53106783/280x180x2/thule.jpg","tinylove":"https://cdn.shoplightspeed.com/shops/608968/files/6512961/280x180x2/tiny-love.jpg","tomy":"https://cdn.shoplightspeed.com/shops/608968/files/6513114/280x180x2/tomy.jpg","toyroyal":"https://cdn.shoplightspeed.com/shops/608968/files/39148609/280x180x2/toyroyal.jpg","trendlabs":"https://cdn.shoplightspeed.com/shops/608968/files/65759350/280x180x2/trend-labs.jpg","tulipjuvenile":"https://cdn.shoplightspeed.com/shops/608968/files/6512959/280x180x2/tulip-juvenile.jpg","tulip":"https://cdn.shoplightspeed.com/shops/608968/files/6512959/280x180x2/tulip-juvenile.jpg","tuntunbaby":"https://cdn.shoplightspeed.com/shops/608968/files/60049535/280x180x2/tuntun-baby.jpg","ubbiworld":"https://cdn.shoplightspeed.com/shops/608968/files/6653930/280x180x2/ubbi-world.jpg","ulubulu":"https://cdn.shoplightspeed.com/shops/608968/files/39247544/280x180x2/ulubulu.jpg","uppababy":"https://cdn.shoplightspeed.com/shops/608968/files/6512962/280x180x2/uppababy.jpg","usborne":"https://cdn.shoplightspeed.com/shops/608968/files/39346625/280x180x2/usborne.jpg","valcobaby":"https://cdn.shoplightspeed.com/shops/608968/files/6492862/280x180x2/valco-baby.jpg","vidiamo":"https://cdn.shoplightspeed.com/shops/608968/files/22234258/280x180x2/vidiamo.jpg","vihart":"https://cdn.shoplightspeed.com/shops/608968/files/67593356/280x180x2/vihart.jpg","vulli":"https://cdn.shoplightspeed.com/shops/608968/files/6492856/280x180x2/vulli.jpg","warmies":"https://cdn.shoplightspeed.com/shops/608968/files/34643172/280x180x2/warmies.jpg","wayb":"https://cdn.shoplightspeed.com/shops/608968/files/19562551/280x180x2/wayb.jpg","westwoodbaby":"https://cdn.shoplightspeed.com/shops/608968/files/53625408/280x180x2/westwood-baby.jpg","winxblink":"https://cdn.shoplightspeed.com/shops/608968/files/22234367/280x180x2/winx-blink.jpg","yookidoo":"https://cdn.shoplightspeed.com/shops/608968/files/23284115/280x180x2/yookidoo.jpg","zoeynaturals":"https://cdn.shoplightspeed.com/shops/608968/files/29360476/280x180x2/zoey-naturals.jpg","zubels":"https://cdn.shoplightspeed.com/shops/608968/files/61213865/280x180x2/zubels.jpg"};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Mike Dec 29 2026: cents always show (.00) on the product
+// price, variant tiles, related, recently viewed, and home.
+const money=n=>'$'+Number(n||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const slugOf=url=>String(url||'').split('?')[0].split('/').filter(Boolean).pop().replace(/\.html$/i,'').toLowerCase();
+function slugFromLocation(pathname,search){
+ const q=new URLSearchParams(search||'');
+ const qs=(q.get('slug')||q.get('product')||'').trim().toLowerCase().replace(/\.html$/,'');
+ if(qs)return qs;
+ const last=String(pathname||'/').split('/').filter(Boolean).pop()||'';
+ if(!last||last==='index.html'||last==='404.html')return '';
+ return decodeURIComponent(last).toLowerCase().replace(/\.html$/,'')}
+const productPageUrl=p=>'https://product.mystrollers.com/'+slugOf(p[2])+'.html';
+// Instant load (Mike Dec 29 7:51 PM): catalog.json is lite
+// (no descriptions/gallery — 3.0MB -> ~0.64MB); each product's
+// description + extra photos live in one of 32 detail shards
+// fetched after first paint. Hash must match build_product.py.
+function detailShard(slug){let h=5381;const t=String(slug||'');
+ for(let i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))>>>0;
+ return 'details-'+String(h%32).padStart(2,'0')+'.json'}
+function cartUrlFor(product,variantId,qty){
+ if(!/^\d+$/.test(String(variantId||'')))return '';
+ let u;try{u=new URL(product).origin+'/cart/add/'+encodeURIComponent(variantId)+'/'}catch(e){return ''}
+ const n=Math.max(1,Math.min(9,parseInt(qty)||1));
+ return n>1?u+'?quantity='+n:u}
+function variantDeepUrl(product,variantId){
+ const slug=slugOf(product);
+ return slug&&/^\d+$/.test(String(variantId||''))
+  ?'https://product.mystrollers.com/'+slug+'.html?id='+encodeURIComponent(variantId):''}
+const cleanColorLabel=v=>String(v||'').replace(/^Color\s*:\s*/i,'').trim();
+function registryUrl(name,price,image,link,color){
+ color=cleanColorLabel(color||'');
+ const named=color&&!String(name).toLowerCase().includes(color.toLowerCase())
+  ?name+' — '+color:name;
+ return 'https://registry.mystrollers.com/#product='+encodeURIComponent(named)+
+  '&product_url='+encodeURIComponent(link||'')+
+  (Number(price)>0?'&price='+encodeURIComponent(price):'')+
+  (image?'&image='+encodeURIComponent(image):'')}
+
+function registryPayload(name,price,image,link,color){
+ color=cleanColorLabel(color||'');
+ const named=color&&!String(name).toLowerCase().includes(color.toLowerCase())
+  ?name+' — '+color:name;
+ return {name:named,price:Number(price)||0,image:image||'',link:link||''}}
+function priceMatchUrl(p,color,variantId){
+ const name=color&&!p[0].toLowerCase().includes(color.toLowerCase())?p[0]+' — '+color:p[0];
+ return 'https://gift.mystrollers.com/price-match.html?product='+encodeURIComponent(name)+
+  '&price='+encodeURIComponent(p[1])+
+  '&url='+encodeURIComponent(variantDeepUrl(p[2],variantId)||productPageUrl(p))}
+const brandKey=s=>(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const brandLogo=b=>BRAND_LOGOS[brandKey(b)]||'';
+// True stock codes (same as search): 2/3 in store, 1 available to
+// order, 0 out. No true-stock row = no badge, never faked.
+const stockLabel=s=>!s?'':s.code===1?'Available to Order':s.code===0?'Out of stock':'Come See In Store';
+const stockClass=s=>!s?'':s.code===1?'back':s.code===0?'out':'in';
+// Qty in stock (Mike Dec 29 2026, same as search): exact
+// Lightspeed qty only when tracked in store (code 2) and >0.
+// Hidden for unknown, 0, Available to Order, Out of stock, and
+// untracked (code 3) — never a fake quantity.
+const stockQtyLabel=s=>(s&&s.code===2&&Number(s.qty)>0)?'Qty in stock: '+Math.floor(Number(s.qty)):'';
+function relatedProducts(products,p,limit){
+ const cat=String(p[5]||'').toLowerCase(),brand=String(p[4]||'').toLowerCase();
+ const top=cat.split('>')[0].trim();
+ return products.filter(x=>x!==p&&slugOf(x[2])!==slugOf(p[2])).map(x=>{
+  let s=0;const xc=String(x[5]||'').toLowerCase();
+  if(brand&&String(x[4]||'').toLowerCase()===brand)s+=40;
+  if(cat&&xc===cat)s+=50;else if(top&&xc.split('>')[0].trim()===top)s+=18;
+  if(Math.abs(Number(x[1])-Number(p[1]))<Math.max(50,Number(p[1])*.35))s+=8;
+  return{x,s}}).filter(r=>r.s>=18).sort((a,b)=>b.s-a.s||a.x[0].localeCompare(b.x[0]))
+  .slice(0,limit||4).map(r=>r.x)}
+// Accessories for this item (Mike Dec 29 2026, exact-fit audit
+// same day): automatic by brand + model/collection + product
+// kind — stroller gear only on strollers, crib rails only on
+// cribs, changing trays/knobs only on dressers, ottomans only
+// on gliders, etc. An accessory's own page shows no accessory
+// row. Exact version/generation ranks first; an accessory that
+// names ONLY another version is excluded for fit-critical
+// types (adapter/seat/bassinet/rain/canopy/tray/cover/wheels)
+// and kept low-ranked for family types (board/organizer/cup/
+// comfort/travel). Cross-brand items are allowed ONLY when the
+// title itself states the exact model+version (e.g. a mattress
+// made for Sleepi V3, an adapter made for Vista V3) — universal
+// accessories are never guessed. Never invented, never another
+// model's gear (no Minu parts on a Vista page).
+const MODEL_STOP=new Set(('stroller strollers complete convertible crib bed dresser chair highchair high infant car seat lightweight double single with and for the in on of to renew classic modern deluxe premium collection system travel folding full size assembled drawer closeout sale new gliding swivel recliner manual electronic power glider ottoman nightstand bookcase hutch changer changing tray rail rails kit conversion toddler double wide short modern').split(' '));
+const titleTokens=s=>String(s||'').toLowerCase().replace(/[®™]/g,'')
+ .replace(/[^a-z0-9]+/g,' ').trim().split(/\s+/).filter(Boolean);
+function modelInfo(p){
+ const brand=new Set(titleTokens(p&&p[4]));
+ let toks=titleTokens(p&&p[0]).filter(t=>!brand.has(t)&&
+  !/^(19|20)\d\d$/.test(t)&&t!=='closeout'&&t!=='sale');
+ // "3 in 1" / "4-in-1" / "8 in 1" is a feature count, never a
+ // generation (Hudson 3-in-1 crib, Moa 8-in-1 high chair).
+ toks=toks.filter((t,i)=>!(/^\d$/.test(t)&&toks[i+1]==='in'&&/^\d$/.test(toks[i+2]||''))&&
+  !(t==='in'&&/^\d$/.test(toks[i-1]||'')&&/^\d$/.test(toks[i+1]||''))&&
+  !(/^\d$/.test(t)&&toks[i-1]==='in'&&/^\d$/.test(toks[i-2]||'')));
+ // Attached model+digit: Donkey6, Donkey5, SnuzPod5, Butterfly1.
+ const attached=toks[0]&&toks[0].match(/^([a-z]{3,})(\d)$/);
+ let primary='',generation='';
+ if(attached){primary=attached[1];generation=attached[2]}
+ const rest=toks.filter(t=>!MODEL_STOP.has(t)&&(t.length>=2||t==='x'||/^\d$/.test(t)));
+ if(!primary)primary=rest[0]||'';
+ const version=toks.find(t=>/^v\d$/.test(t)||/^[a-z]\d$/.test(t))||'';
+ if(!generation&&/^[1-9]$/.test(rest[1]||'')&&rest[0]===primary)generation=rest[1];
+ const phrase=(primary.length>=3&&rest[1]&&/^[a-z]{3,}$/.test(rest[1])&&rest[1]!=='plus')
+  ?primary+' '+rest[1]:primary;
+ return{primary,version,generation,phrase}}
+function accessoryType(x){
+ const t=String(x[0]||'').toLowerCase(),c=String(x[5]||'').toLowerCase(),b=t+' | '+c;
+ const has=re=>re.test(b);
+ if(/seat complete|with bassinet|complete stroller|stroller with seat/.test(t))return null;
+ if(/dresser/.test(t)&&!/knob/.test(t))return null;
+ if(/(high ?chair|highchair)/.test(t)&&/with|classic|high ?chair[^,]*,|high ?chair.*\band\b/.test(t))return null;
+ if(/car seat with base|infant car seat/.test(t)&&!/adapter|cover|protector/.test(t))return null;
+ if(/stroller/.test(t)&&!has(/adapter|adaptor|rain|travel ?bag|organizer|cup holder|snack tray|piggy|board|liner|footmuff|canopy|bassinet stand|bumper bar/))return null;
+ if(/(high ?chair|highchair)/.test(t)&&!has(/cushion|tray|baby set|newborn set|storage/))return null;
+ if(/\bcrib\b/.test(t)&&!has(/sheet|rail|mattress|changer|extension|canopy|drape|conversion/))return null;
+ if(has(/mattress cover|basket cover|handle bar cover|bumper covers|seat protector|wheel covers|snap on storage|storage basket|essentials bag|tote bag|cooler/))return['cover',24];
+ if(/ottoman/.test(t))return['ottoman',36];
+ if(/knob/.test(t))return['knob',30];
+ if(/hutch/.test(t))return['hutch',28];
+ if(/helmet/.test(t))return['helmet',30];
+ if(/organizer/.test(t))return['organizer',34];
+ if(/changing tray/.test(t))return['changing-tray',34];
+ if(/snack tray|child tray|\btray\b/.test(t))return['tray',34];
+ if(/cup holder|parent console|belly bar|bumper bar/.test(t))return['cup-tray',34];
+ if(has(/adapter|adaptor/))return['adapter',38];
+ if(has(/piggy ?back|kid board|wheeled board|ride[- ]along/))return['board',60];
+ if(has(/travel ?bag|travelsafe|transport.*bag/))return['travel',32];
+ if(has(/rain cover|rain shield|\brain\b|sun canopy|canopy|sunshade|insect net|mosquito net|sun cover|sun protector|drape rod/))return['weather',30];
+ if(has(/rumble ?seat|second seat|sibling seat|seat pack/))return['seat',44];
+ if(has(/bassinet stand/))return['stand',30];
+ if(has(/bassinet|carrycot|\bcot\b/))return['bassinet',42];
+ if(has(/footmuff|handmuff|ganoosh|\bliner\b|snugseat|\bcushion|winter cover|\binsert\b|inlay|leg rest|handle bar|\bpillow\b/))return['comfort',28];
+ if(has(/conversion|bed rail|guard rail/))return['conversion',36];
+ if(has(/toddler rail/))return['rail',38];
+ if(has(/footboard/))return['footboard',30];
+ if(has(/changing tray|changer/))return['changing-tray',34];
+ if(has(/baby set|newborn set/))return['baby-set',40];
+ if(has(/storage bin/))return['storage',26];
+ if(has(/fitted sheet|protection sheet|sheet set|\bsheet\b/))return['sheet',28];
+ if(has(/extension/))return['extension',32];
+ if(has(/mattress/))return['mattress',30];
+ if(has(/all[- ]terrain wheels|wheel reflectors|wheel caps|\bwheels\b/))return['wheels',22];
+ if(has(/latch base|car seat base|infant.*\bbase\b/))return['base',26];
+ if(/accessor/.test(t))return['accessory',18];
+ return null}
+// What the main product IS decides which accessory types may
+// show. 'accessory' = this page is itself an accessory, so no
+// accessory row (a Fox adapter page must not sell other
+// adapters). Main-with-accessory bundles stay main products.
+function productKind(p){
+ const t=String(p[0]||'').toLowerCase(),c=String(p[5]||'').toLowerCase();
+ if(/^accessories\b/.test(c))return'accessory';
+ const bundle=/with (toddler rail|toddler bed|cushion|changing tray|bassinet|seat|newborn set|tray|foot ?rest)/.test(t);
+ // Main furniture heads beat accessory words inside the title
+ // (Changer Dresser, recliner contains "liner", crib bundles).
+ if(/dresser|\bchest\b/.test(t)&&!/knob|changing tray$/.test(t))return'dresser';
+ if(/night ?stand|bookcase|toddler bed|full size bed|twin bed|bunk bed/.test(t)&&!/crib|conversion/.test(t))return'furniture';
+ if(/glider|recliner|chair and half/.test(t)&&!/ottoman|cushion/.test(t))return'glider';
+ if(/\bcrib\b/.test(t)&&!/sheet|rail|mattress|changer|canopy|extension|conversion|liner/.test(t))return'crib';
+ if(/bassinet|sleeper/.test(t)&&!/stand|sheet|mattress|cover|bag|liner|protector|rain/.test(t))return'bassinet';
+ if(!bundle&&accessoryType(p)&&!/complete|stroller with/.test(t))return'accessory';
+ if(/stroller|seat complete|seat with bassinet/.test(t)||/strollers > (single|double|light)/.test(c))return'stroller';
+ if(/\bcrib\b|sleepi (bed|mini bundle)/.test(t))return'crib';
+ if(/dresser|changing table|changer dresser/.test(t))return'dresser';
+ if(/glider|recliner|chair and half|swivel chair|nursery chair/.test(t))return'glider';
+ if(/high ?chair|highchair/.test(t))return'highchair';
+ if(/car seat/.test(t)||/infant car seats/.test(c))return'carseat';
+ if(/bassinet|sleeper|snoozi|snoo\b/.test(t))return'bassinet';
+ if(/trike|scooter/.test(t))return'trike';
+ if(/swing|bouncer|rocker/.test(t))return'swing';
+ return'other'}
+const KIND_TYPES={
+ stroller:['seat','bassinet','adapter','board','travel','weather','comfort','organizer','tray','cup-tray','cover','wheels','stand','accessory'],
+ crib:['rail','conversion','footboard','changing-tray','sheet','mattress','weather','extension','comfort','accessory'],
+ dresser:['changing-tray','knob','hutch','accessory'],
+ glider:['ottoman','comfort','accessory'],
+ highchair:['comfort','tray','baby-set','storage','accessory'],
+ carseat:['base','weather','cover','comfort','adapter','accessory'],
+ bassinet:['sheet','mattress','stand','travel','comfort','weather','accessory'],
+ trike:['helmet','accessory'],
+ swing:['comfort','accessory'],
+ furniture:[],
+ other:null};
+const FIT_CRITICAL=new Set(['adapter','seat','bassinet','weather','tray','cover','wheels','rail','conversion','changing-tray','sheet','mattress','base']);
+function accessoryProducts(products,p,limit){
+ const kind=productKind(p);if(kind==='accessory')return[];
+ const allowed=KIND_TYPES[kind];
+ const m=modelInfo(p);if(!m.primary||m.primary.length<2)return[];
+ if(['organic','classic','natural','baby','knit','crochet','avent','universal','extra','waterproof','reversible','comfort','close','large','regular','small','diaper','changing','toddler','signature','series'].includes(m.primary))return[];
+ const brand=brandKey(p[4]);if(!brand)return[];
+ const escRe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ const primaryRe=new RegExp('(^|[^a-z])'+escRe(m.primary)+'([0-9])?([^a-z]|$)');
+ const scored=[];
+ for(const x of products){
+  if(x===p||slugOf(x[2])===slugOf(p[2]))continue;
+  if(/out of stock/i.test(String(x[6]||'')))continue;
+  const title=String(x[0]||'').toLowerCase(),cat=String(x[5]||'').toLowerCase();
+  const pm=title.match(primaryRe)||cat.match(primaryRe);
+  if(!pm)continue;
+  const type=accessoryType(x);if(!type)continue;
+  // Mini size never fits the full-size model and vice versa.
+  if(/\bmini\b/.test(title)!==/\bmini\b/.test(String(p[0]).toLowerCase())&&
+   ['sheet','mattress','rail','conversion','comfort'].includes(type[0]))continue;
+  // "Butterfly 1 Only" board never on a Butterfly 2 page.
+  if(m.generation&&new RegExp(escRe(m.primary)+' ?[1-9] only').test(title)&&
+   !title.includes(m.primary+' '+m.generation))continue;
+  // Other/swing kinds need the full model phrase in the title,
+  // not one generic word (no carrier bibs on a bouncer page).
+  if((kind==='other'||kind==='swing')&&m.phrase===m.primary&&!m.version&&!m.generation)continue;
+  if((kind==='other'||kind==='swing')&&m.phrase!==m.primary&&!title.includes(m.phrase)&&
+   !(m.version&&title.includes(m.primary)&&title.includes(m.version)))continue;
+  if(allowed&&!allowed.includes(type[0]))continue;
+  const sameBrand=brandKey(x[4])===brand;
+  let s=type[1];
+  if(m.phrase!==m.primary&&title.includes(m.phrase))s+=20;
+  if(cat.includes(m.primary))s+=15;
+  // Version fit: exact version in title = proven fit. Only
+  // another version named = excluded when fit-critical, else
+  // family item ranked low. No version named = family item.
+  const versions=[...title.matchAll(/\bv\d\b/g)].map(v=>v[0]);
+  if(m.version){
+   if(versions.includes(m.version))s+=50;
+   else if(versions.length){if(FIT_CRITICAL.has(type[0]))continue;s-=25}
+   if(title.includes(m.primary+' '+m.version))s+=10}
+  // Generation fit: Butterfly 1 adapter never on Butterfly 2,
+  // Donkey2 cover never on Donkey 6; attached digits count.
+  const gens=[...title.matchAll(new RegExp(escRe(m.primary)+' ?([1-9])','g'))].map(v=>v[1]);
+  if(pm[2])gens.push(pm[2]);
+  if(m.generation){
+   if(gens.length&&!gens.includes(m.generation)&&FIT_CRITICAL.has(type[0]))continue;
+   if(gens.includes(m.generation))s+=40;
+   else if(gens.length)s-=25}
+  // Cross-brand only on a title-stated exact fit.
+  if(!sameBrand){
+   const exact=(m.version&&versions.includes(m.version))||
+    (m.generation&&gens.includes(m.generation))||
+    (!m.version&&!m.generation&&title.includes(m.phrase)&&m.phrase!==m.primary);
+   if(!exact)continue;
+   s-=20}
+  if(/^closeout/.test(title))s-=15;
+  if(/^sale/.test(title))s-=5;
+  scored.push({x,s,type:type[0]})}
+ scored.sort((a,b)=>b.s-a.s||Number(b.x[1])-Number(a.x[1])||a.x[0].localeCompare(b.x[0]));
+ // Dedupe same-name listings (keep best-ranked), then one per
+ // accessory type first so the row is a useful mix (seat,
+ // bassinet, adapters, board, travel...) not eight of one kind.
+ const seenName=new Set(),deduped=[];
+ for(const r of scored){
+  const key=titleTokens(r.x[0]).filter(t=>t!=='closeout'&&t!=='sale').join(' ');
+  if(seenName.has(key))continue;
+  seenName.add(key);deduped.push(r)}
+ const want=limit||8,picked=[],seenType=new Set();
+ for(const r of deduped){
+  if(picked.length>=want)break;
+  if(seenType.has(r.type))continue;
+  seenType.add(r.type);picked.push(r)}
+ const typeCount={};picked.forEach(r=>typeCount[r.type]=(typeCount[r.type]||0)+1);
+ for(const r of deduped){
+  if(picked.length>=want)break;
+  if(picked.includes(r)||(typeCount[r.type]||0)>=2)continue;
+  typeCount[r.type]=(typeCount[r.type]||0)+1;picked.push(r)}
+ return picked.sort((a,b)=>b.s-a.s).map(r=>r.x)}
+function skuFor(p,v){
+ const vs=v&&String(v.sku||'').trim();
+ if(vs)return{label:'SKU',value:vs};
+ const mpn=String((p&&p[10])||'').trim();
+ return mpn?{label:'MPN',value:mpn}:null}
+function specRows(p,color,v){
+ const rows=[];
+ if(p[4])rows.push(['Brand',p[4]]);
+ const sk=skuFor(p,v);
+ if(sk)rows.push([sk.label==='SKU'?'SKU':'Manufacturer SKU',sk.value]);
+ if(color)rows.push(['Color / option',color]);
+ rows.push(['Condition','New']);
+ if(p[9])rows.push(['UPC / GTIN',p[9]]);
+ return rows}
+// Service boxes (Mike Dec 29 2026 photo): furniture categories
+// pay $149 local delivery/assembly, everything else (gear) FREE.
+// Category-based only — never guessed from the title.
+const isFurniture=p=>/furniture|nursery chairs/i.test(String((p&&p[5])||''));
+const deliveryLine=p=>isFurniture(p)
+ ?'Furniture delivery & assembly $149 locally.'
+ :'Baby gear delivered & assembled FREE locally.';
+const WISHLIST_URL='https://www.mystrollers.com/account/wishlist/';
+// Exact old-site add pattern seen on mystrollers.com homepage
+// Dec 29 2026: /account/wishlistAdd/<productId>/?variant_id=<id>
+// (catalog field 11 is that product id, verified Doona X).
+const wishlistUrl=(p,variantId)=>
+ (/^\d+$/.test(String((p&&p[11])||''))&&/^\d+$/.test(String(variantId||'')))
+ ?'https://www.mystrollers.com/account/wishlistAdd/'+p[11]+'/?variant_id='+encodeURIComponent(variantId)
+ :WISHLIST_URL;
+// No verified old-site compare URL in our files — Compare goes
+// to a brand search instead of guessing a broken compare link.
+const compareUrl=p=>'https://search.mystrollers.com/?q='+
+ encodeURIComponent(String((p&&p[4])||'').trim()||'stroller');
+// Breadcrumb categories are real links (Mike Dec 29 7:57 PM):
+// known top categories go to their mystrollers.com category
+// page (same URLs as the All Categories menu); anything else
+// goes to our search for that category — never a dead label.
+const CATEGORY_URLS={'strollers':'https://www.mystrollers.com/strollers/',
+ 'car seats':'https://www.mystrollers.com/gear/car-seats/',
+ 'furniture':'https://www.mystrollers.com/furniture/',
+ 'nursery':'https://www.mystrollers.com/nursery/',
+ 'gear':'https://www.mystrollers.com/gear/',
+ 'feeding & nursing':'https://www.mystrollers.com/feeding-nursing/',
+ 'health & safety':'https://www.mystrollers.com/health-safety/',
+ 'toys':'https://www.mystrollers.com/toys/',
+ 'accessories':'https://www.mystrollers.com/accessories/',
+ 'clothing':'https://www.mystrollers.com/clothing/',
+ 'closeout items':'https://www.mystrollers.com/closeout-items/',
+ 'shop by need':'https://www.mystrollers.com/shop-by-need/',
+ 'brands':'https://www.mystrollers.com/brands/'};
+const categoryUrl=c=>CATEGORY_URLS[String(c||'').trim().toLowerCase()]||
+ 'https://search.mystrollers.com/?q='+encodeURIComponent(String(c||'').trim());
+const shareUrl=(p,variantId)=>productPageUrl(p)+
+ (/^\d+$/.test(String(variantId||''))?'?id='+encodeURIComponent(variantId):'');
+// Share copied from current mystrollers.com product page
+// (Mike Dec 29 2026): old page markup is
+// <a href="#" class="product-sub-link share-button"
+//  data-title="<product title>" data-url="<plain mystrollers
+//  .com product URL>">Share this product <i icon-share></a>,
+// bound by theme.helpers.bindShareButton('.share-button') on
+// pages/product.rain (saved product pages + theme global.js).
+// So Share opens the native share sheet with exactly that
+// title + plain old-site URL (no variant, no product-domain
+// link); browsers without navigator.share copy that URL.
+const oldShareData=p=>({title:String((p&&p[0])||''),
+ url:String((p&&p[2])||'').split('?')[0]});
+// Recently viewed (Mike Dec 29 2026): browser-only localStorage,
+// newest first. Keep the current item plus eight earlier items in
+// storage so the section can show a full eight after excluding it.
+const RECENT_KEY='bc-recently-viewed-v1';
+const RECENT_LIMIT=8;
+function recentEntry(x){
+ if(!x||typeof x!=='object')return null;
+ const slug=String(x.slug||'').trim().toLowerCase().replace(/\.html$/,'');
+ const name=String(x.name||'').trim();
+ const image=String(x.image||'').trim();
+ const price=Number(x.price);
+ if(!/^[a-z0-9][a-z0-9-]*$/.test(slug)||!name||!image||
+  !Number.isFinite(price)||price<0)return null;
+ return{slug,name,image,price}}
+function normalizeRecent(list,currentSlug,limit){
+ const current=String(currentSlug||'').trim().toLowerCase().replace(/\.html$/,'');
+ const seen=new Set(),out=[];
+ for(const raw of Array.isArray(list)?list:[]){
+  const item=recentEntry(raw);
+  if(!item||item.slug===current||seen.has(item.slug))continue;
+  seen.add(item.slug);out.push(item);
+  if(out.length>=(limit||RECENT_LIMIT))break}
+ return out}
+function recordRecent(list,p,limit){
+ const item=p?recentEntry({slug:slugOf(p[2]),name:p[0],image:p[3],price:p[1]}):null;
+ if(!item)return normalizeRecent(list,'',(limit||RECENT_LIMIT)+1);
+ return[item,...normalizeRecent(list,item.slug,limit||RECENT_LIMIT)]}
+// Gallery swipe (Mike Dec 29 2026): swipe/drag changes only the
+// displayed photo. It never changes the selected variant/color,
+// SKU, stock, cart, registry, or price-match state.
+function galleryImageKey(u){
+ const m=String(u||'').match(/\/files\/(\d+)\//);
+ return m?'file:'+m[1]:String(u||'')}
+const sameGalleryImage=(a,b)=>!!a&&!!b&&galleryImageKey(a)===galleryImageKey(b);
+function uniqueGalleryImages(images){
+ const seen=new Set(),out=[];
+ for(const u of Array.isArray(images)?images:[]){
+  if(!u)continue;
+  const key=galleryImageKey(u);
+  if(seen.has(key))continue;
+  seen.add(key);out.push(u)}
+ return out}
+function galleryStep(current,step,count){
+ const n=parseInt(count)||0;
+ if(n<=0)return 0;
+ const next=(parseInt(current)||0)+(parseInt(step)||0);
+ return ((next%n)+n)%n}
+function swipeStep(dx,dy){
+ const x=Number(dx)||0,y=Number(dy)||0;
+ if(Math.abs(x)<42||Math.abs(x)<Math.abs(y)*1.25)return 0;
+ return x<0?1:-1}
+// Features 1-8 (Mike Dec 29 2026 "add all"): sticky cart, Buy
+// Now, zoom, Google reviews, Complete the set, Notify, shared
+// recently-viewed cookie. No invented dates/reviews; exact
+// variant only, never guessed. (Delivery ZIP checker removed
+// Dec 30 2026 — customers thought local-only; box now leads
+// with We Ship Nationwide, Mike approved sample + furniture
+// ships too.)
+const buyNowUrl=(p,variantId,qty)=>cartUrlFor(p&&p[2],variantId,qty);
+// Verified checkout route (Mike Dec 29 2026 "Buy now checkout
+// not working to correct place"): the old site's own pages link
+// "Proceed to checkout" to https://www.mystrollers.com/checkout/
+// (saved site backup brands.html Dec 16 2026, checkout config +
+// button href; route loads live Dec 29 2026). Buy Now first
+// fetches the exact variant cart/add (same no-cors credentialed
+// pattern Complete-the-set proved live Dec 29: fetched items
+// landed in the cart), then navigates to /checkout/. If the
+// fetch fails it falls back to navigating cart/add itself, so
+// the item is still added — never an empty checkout, never a
+// guessed route or color.
+function checkoutUrlFor(product){
+ try{const u=new URL(product);
+  if(!/(^|\.)mystrollers\.com$/i.test(u.hostname))return '';
+  return u.origin+'/checkout/'}catch(e){return ''}}
+// Add to Cart stays on this page (Mike Dec 29 2026: "when
+// adding to cart from products page let it stay on same page
+// but add to cart"). Fetch the exact variant cart/add
+// credentialed/no-cors, show Added confirmation, and bump the
+// header cart count — no navigation. Unresolved color stays
+// here with a Pick a color oval (Dec 30), never guessed.
+function cartPageUrlFor(product){
+ try{const u=new URL(product);
+  if(!/(^|\.)mystrollers\.com$/i.test(u.hostname))return '';
+  return u.origin+'/cart/'}catch(e){return ''}}
+const isCartAddUrl=u=>/\/cart\/add\/\d+\//.test(String(u||''));
+const cartQtyFromAddUrl=u=>{try{return Math.max(1,parseInt(new URL(u).searchParams.get('quantity'))||1)}catch(e){return 1}};
+const nextCartCount=(current,added)=>Math.max(0,parseInt(current)||0)+Math.max(0,parseInt(added)||0);
+function bumpCartCount(added){
+ const badge=document.querySelector('.bc-cartqty');
+ let current=badge?parseInt(badge.textContent)||0:0;
+ try{current=Math.max(current,parseInt(sessionStorage.getItem('bc-cart-count-v1'))||0)}catch(e){}
+ const next=nextCartCount(current,added);
+ if(badge)badge.textContent=next;
+ try{sessionStorage.setItem('bc-cart-count-v1',String(next))}catch(e){}
+ return next}
+function initCartCount(){
+ const badge=document.querySelector('.bc-cartqty');if(!badge)return;
+ try{const n=parseInt(sessionStorage.getItem('bc-cart-count-v1'))||0;
+  if(n>0)badge.textContent=n}catch(e){}}
+let cartToastTimer=null;
+function showAddedToast(count){
+ let toast=document.getElementById('cartToast');
+ if(!toast){toast=document.createElement('div');toast.id='cartToast';
+  toast.className='carttoast';toast.setAttribute('role','status');
+  toast.setAttribute('aria-live','polite');document.body.appendChild(toast)}
+ toast.innerHTML='<span>Added to cart \u2713'+(count?' ('+count+')':'')+'</span>'+
+  '<a href="https://www.mystrollers.com/cart/">View Cart</a>';
+ toast.classList.add('show');
+ clearTimeout(cartToastTimer);
+ cartToastTimer=setTimeout(()=>toast.classList.remove('show'),3500)}
+function finishAddButton(el,ok,label){
+ if(!el)return;delete el.dataset.busy;el.removeAttribute('aria-busy');
+ el.textContent=ok?'Added \u2713':'Could not add \u2014 tap again';
+ setTimeout(()=>{if(el.isConnected&&!el.dataset.busy)el.textContent=label},ok?2200:3000)}
+async function addStayOnPage(add,el,label){
+ if(el&&el.dataset.busy)return false;
+ if(el){el.dataset.busy='1';el.setAttribute('aria-busy','true');
+  el.textContent='Adding\u2026'}
+ try{await fetch(add,{credentials:'include',mode:'no-cors'});
+  const count=bumpCartCount(cartQtyFromAddUrl(add));
+  showAddedToast(count);finishAddButton(el,true,label);return true}
+ catch(err){finishAddButton(el,false,label);return false}}
+
+// Add to Registry stays on this page (Mike Dec 29 6:37 PM,
+// same as Add to Cart): hidden registry.mystrollers.com
+// ?embed=add bridge uses the customer's own signed-in/saved
+// registry session and replies added/already/needs_auth.
+// No navigation on add; needs_auth shows a sign-in link in
+// the toast (item held pending there), never a fake Added.
+function showToastMsg(text,href,linkText){
+ let toast=document.getElementById('cartToast');
+ if(!toast){toast=document.createElement('div');toast.id='cartToast';
+  toast.className='carttoast';toast.setAttribute('role','status');
+  toast.setAttribute('aria-live','polite');document.body.appendChild(toast)}
+ toast.innerHTML='<span>'+esc(text)+'</span>'+
+  (href?'<a href="'+esc(href)+'">'+esc(linkText||'View Registry')+'</a>':'');
+ toast.classList.add('show');
+ clearTimeout(cartToastTimer);
+ cartToastTimer=setTimeout(()=>toast.classList.remove('show'),6000)}
+const REGISTRY_ORIGIN='https://registry.mystrollers.com';
+let registryFrame=null,registryReady=null,registrySeq=0;
+const registryPending=new Map();
+if(typeof window!=='undefined')window.addEventListener('message',e=>{
+ if(e.origin!==REGISTRY_ORIGIN||!registryFrame||
+    e.source!==registryFrame.contentWindow)return;
+ const d=e.data||{};
+ if(d.type==='bc-registry-ready'&&registryReady)registryReady.resolve();
+ if(d.type==='bc-registry-add-result'&&registryPending.has(d.id)){
+  registryPending.get(d.id)(d);registryPending.delete(d.id)}});
+function ensureRegistryFrame(){
+ if(registryFrame)return registryReady.promise;
+ registryFrame=document.createElement('iframe');
+ registryFrame.src=REGISTRY_ORIGIN+'/?embed=add';
+ registryFrame.title='Baby Central registry';
+ registryFrame.setAttribute('aria-hidden','true');
+ registryFrame.style.cssText='position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;border:0';
+ let resolveReady,rejectReady;
+ const promise=new Promise((res,rej)=>{resolveReady=res;rejectReady=rej});
+ registryReady={promise,resolve:resolveReady};
+ const ping=()=>{try{registryFrame.contentWindow.postMessage(
+  {type:'bc-registry-ping'},REGISTRY_ORIGIN)}catch(e){}};
+ registryFrame.addEventListener('load',ping);
+ document.body.appendChild(registryFrame);
+ const iv=setInterval(ping,600);
+ const to=setTimeout(()=>{clearInterval(iv);
+  rejectReady(new Error('registry bridge timeout'))},9000);
+ promise.then(()=>{clearInterval(iv);clearTimeout(to)},
+  ()=>{clearInterval(iv);clearTimeout(to)});
+ return promise}
+async function addToRegistryStay(product,el,label){
+ if(el&&el.dataset.busy)return false;
+ if(el){el.dataset.busy='1';el.setAttribute('aria-busy','true');
+  el.textContent='Adding…'}
+ const finish=(text,ms)=>{if(!el)return;delete el.dataset.busy;
+  el.removeAttribute('aria-busy');el.textContent=text;
+  setTimeout(()=>{if(el.isConnected&&!el.dataset.busy)
+   el.textContent=label},ms||2600)};
+ try{
+  await ensureRegistryFrame();
+  const id='bc-reg-'+(++registrySeq)+'-'+Date.now();
+  const result=await new Promise((resolve,reject)=>{
+   registryPending.set(id,resolve);
+   registryFrame.contentWindow.postMessage(
+    {type:'bc-registry-add',id,product},REGISTRY_ORIGIN);
+   setTimeout(()=>{if(registryPending.delete(id))
+    reject(new Error('registry add timeout'))},15000)});
+  if(result.status==='added'){
+   showToastMsg('Added to Registry ✓',result.registryUrl,'View Registry');
+   finish('Added to Registry ✓');return true}
+  if(result.status==='already'){
+   showToastMsg('Already on your registry ✓',result.registryUrl,'View Registry');
+   finish('Already on Registry ✓');return true}
+  if(result.status==='needs_auth'){
+   showToastMsg('Sign in or create your registry to finish adding',
+    result.continueUrl,'Open Registry');
+   finish('Sign in to add',4000);return false}
+  throw new Error(result.message||'registry add failed');
+ }catch(err){
+  showToastMsg('Could not add to registry — tap again',
+   registryUrl(product.name,product.price,product.image,product.link,''),
+   'Open Registry');
+  finish('Could not add — tap again',3500);return false}}
+
+const bundleTotal=items=>(items||[]).reduce((s,x)=>s+(x.checked?Number(x.price)||0:0),0);
+function exactVariantFor(product,all){
+ const vars=(all||[]).filter(v=>/^\d+$/.test(String(v.variantId||'')));
+ if(vars.length===1)return vars[0];
+ const main=fileIdOf(product&&product[3]);
+ const hits=vars.filter(v=>String(v.imageId||'')===main);
+ return hits.length===1?hits[0]:null}
+const fileIdOf=u=>((u||'').match(/\/files\/(\d+)\//)||[])[1]||'';
+// Accessory card buttons (Mike Dec 29 2026): exact variant only
+// (sole variant or unique main-image match, same rule as the
+// bundle). Unresolved/ambiguous = no cart URL, the button goes
+// to that accessory's product page to pick its color — never a
+// guessed color. Registry = incoming flow; exact variant adds
+// its color, deep link (?id=), and variant image, unresolved
+// keeps the plain product name/link/image.
+function accessoryVariantImg(p,v){
+ const shop=String((p&&p[3])||'').match(/\/shops\/(\d+)\/files\//);
+ if(v&&v.imageId&&shop)
+  return 'https://cdn.shoplightspeed.com/shops/'+shop[1]+
+   '/files/'+v.imageId+'/500x500x2/image.jpg';
+ return (p&&p[3])||''}
+const accessoryCartUrl=(p,v)=>v?cartUrlFor(p&&p[2],v.variantId,1):'';
+function accessoryRegistryUrl(p,v){
+ return registryUrl(p[0],p[1],accessoryVariantImg(p,v),
+  v?variantDeepUrl(p[2],v.variantId):productPageUrl(p),
+  v?cleanColorLabel(v.label):'')}
+const RECENT_COOKIE='bc-recent-slugs';
+function recentCookieValue(list){
+ return normalizeRecent(list,'',RECENT_LIMIT+1).map(x=>x.slug).join(',')}
+function parseRecentCookie(cookie){
+ const m=String(cookie||'').match(/(?:^|;\s*)bc-recent-slugs=([^;]*)/);
+ if(!m)return[];
+ return decodeURIComponent(m[1]).split(',').map(s=>s.trim().toLowerCase())
+  .filter(s=>/^[a-z0-9][a-z0-9-]*$/.test(s)).slice(0,RECENT_LIMIT+1)}
+function notifyContactOk(c){
+ c=String(c||'').trim();
+ return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(c)||
+  c.replace(/\D/g,'').replace(/^1(?=\d{10}$)/,'').length===10}
+const GOOGLE_REVIEWS_URL='https://www.google.com/maps/place/Baby+Central/@40.5928216,-73.9741644,17z/data=!4m8!3m7!1s0x89c2445700e60a27:0xd2f145e9142c360!8m2!3d40.5928216!4d-73.9741644!9m1!1b1!16s%2Fg%2F1tfwl85f';
+// Real homepage Google reviews (4.9 / 431), copied from the live
+// store page Dec 29 2026. Never placeholder wording.
+const GOOGLE_REVIEWS=[
+ {name:'Amanda Henderson',when:'4 months ago',text:'It is always a pleasure shopping at Baby Central! The employees are warm and helpful and they truly have everything you and your baby can need. We received our dresser today and the delivery / set up couldn\u2019t have been more professional and seamless. Thank you Baby Central!'},
+ {name:'johanna bensalel',when:'8 months ago',text:'Fun store with a broad selection of strollers, cribs, and everything you\u2019ll need for baby. The people that work there are knowledgeable and very helpful. Definitely recommend this store so you can try things out or see them in person to help make decisions on what to buy for baby.'},
+ {name:'Rossana DeStefano',when:'6 months ago',text:'I\u2019ve shopped at Baby Central for three of my grandchildren. Mike is super nice to work with , he has the most competitive pricing and the most beautiful furniture and cribs . Thank you for your excellent customer service !! Will be back!!'}];
+/*PRODUCT-CORE-END*/
+const $=id=>document.getElementById(id);
+let PRODUCTS=[],STOCK=null,cur=null,variants=[],sel=-1,qtyN=1,resolved=false,RECENT_ITEMS=[],variantPromise=null;
+let DETAILS_STATE='idle';
+let galleryUrls=[],galleryIdx=0,galleryTouched=false;
+function readRecent(){
+ try{return normalizeRecent(JSON.parse(localStorage.getItem(RECENT_KEY)||'[]'),'',RECENT_LIMIT+1)}
+ catch(e){return[]}}
+function rememberCurrent(){
+ RECENT_ITEMS=normalizeRecent(readRecent(),slugOf(cur[2]),RECENT_LIMIT);
+ const next=recordRecent(readRecent(),cur,RECENT_LIMIT);
+ try{localStorage.setItem(RECENT_KEY,JSON.stringify(next))}catch(e){}
+ // Shared .mystrollers.com cookie (slugs only) so search. can
+ // show Recently viewed too — localStorage is per-subdomain.
+ try{if(/mystrollers\.com$/.test(location.hostname))
+  document.cookie=RECENT_COOKIE+'='+encodeURIComponent(recentCookieValue(next))+
+   '; Domain=.mystrollers.com; Path=/; Max-Age=2592000; SameSite=Lax'}catch(e){}}
+function recentCards(){
+ // Prefer today's catalog name/price/image for a stored slug;
+ // keep the stored card if that product has left the catalog.
+ return RECENT_ITEMS.map(item=>{
+  const p=PRODUCTS.find(x=>slugOf(x[2])===item.slug);
+  return p?{slug:item.slug,name:p[0],image:p[3],price:p[1]}:item})}
+const fileId=u=>((u||'').match(/\/files\/(\d+)\//)||[])[1]||'';
+const shopId=u=>((u||'').match(/\/shops\/(\d+)\/files\//)||[])[1]||'';
+function variantImg(v){
+ if(v&&v.imageId&&shopId(cur[3]))
+  return 'https://cdn.shoplightspeed.com/shops/'+shopId(cur[3])+'/files/'+v.imageId+'/500x500x2/image.jpg';
+ return cur[3]}
+function stockForProduct(p){const s=STOCK&&STOCK.p&&STOCK.p[slugOf(p[2])];
+ return Array.isArray(s)?{code:s[0],qty:s[1]}:null}
+function stockForVariant(id){const s=STOCK&&id&&STOCK.v&&STOCK.v[String(id)];
+ return Array.isArray(s)?{code:s[0],qty:s[1]}:null}
+function sanitizeDesc(html){
+ if(!html)return '<p>Call us at 718-372-2229 or visit our Brooklyn showroom for details on this item.</p>';
+ try{const doc=new DOMParser().parseFromString(String(html),'text/html');
+  doc.querySelectorAll('script,iframe,style,form,object,embed,link,meta').forEach(e=>e.remove());
+  doc.querySelectorAll('*').forEach(e=>{[...e.attributes].forEach(a=>{
+   if(/^on/i.test(a.name)||(/^(href|src)$/i.test(a.name)&&/^\s*javascript:/i.test(a.value)))
+    e.removeAttribute(a.name)})});
+  return doc.body.innerHTML||'<p></p>'}catch(e){return '<p>'+esc(String(html).replace(/<[^>]+>/g,' '))+'</p>'}}
+function setMeta(p){
+ document.title=p[0]+' | Baby Central Brooklyn';
+ const desc=(p[8]||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,155);
+ const m=document.querySelector('meta[name="description"]');if(m&&desc)m.content=desc;
+ $('canonical').href=productPageUrl(p);$('ogtitle').content=p[0];$('ogimage').content=p[3]||'';
+ let ld=$('ldjson');if(!ld){ld=document.createElement('script');ld.type='application/ld+json';ld.id='ldjson';document.head.appendChild(ld)}
+ const s=stockForProduct(p);
+ ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'Product',name:p[0],
+  image:p[3]||undefined,brand:p[4]?{'@type':'Brand',name:p[4]}:undefined,
+  gtin:p[9]||undefined,mpn:p[10]||undefined,
+  offers:{'@type':'Offer',url:productPageUrl(p),priceCurrency:'USD',price:Number(p[1]).toFixed(2),
+   availability:!s?'https://schema.org/InStock':s.code===0?'https://schema.org/OutOfStock'
+    :s.code===1?'https://schema.org/PreOrder':'https://schema.org/InStoreOnly'}})}
+function galleryImages(){
+ return uniqueGalleryImages([cur[3],...(cur[7]||[])])}
+function buildGalleryUrls(){
+ const urls=galleryImages();
+ const v=selectedVariant(),vimg=v?variantImg(v):'';
+ // A selected color photo belongs in the swipe sequence even
+ // when the feed gallery does not carry that exact file.
+ if(vimg&&!urls.some(u=>sameGalleryImage(u,vimg)))urls.unshift(vimg);
+ return urls}
+function renderGalleryThumbs(){
+ const box=$('thumbs');if(!box)return;
+ const signature=galleryUrls.join('\n');
+ if(box.dataset.signature!==signature){
+  const left=box.scrollLeft;
+  box.innerHTML=galleryUrls.map((u,i)=>
+   '<button type="button" data-img="'+esc(u)+'" data-i="'+i+'" aria-label="View image '+(i+1)+'"><img src="'+esc(u)+'" alt="" loading="lazy" draggable="false"></button>').join('');
+  box.dataset.signature=signature;box.scrollLeft=left}
+ box.querySelectorAll('button[data-img]').forEach((b,i)=>{
+  b.classList.toggle('on',i===galleryIdx);
+  b.setAttribute('aria-current',i===galleryIdx?'true':'false')});
+ const active=box.children[galleryIdx];
+ if(active){
+  const left=active.offsetLeft,right=left+active.offsetWidth;
+  if(left<box.scrollLeft)box.scrollTo({left:Math.max(0,left-8),behavior:'smooth'});
+  else if(right>box.scrollLeft+box.clientWidth)
+   box.scrollTo({left:right-box.clientWidth+8,behavior:'smooth'})}}
+function syncGallery(preferred){
+ if(!cur)return;
+ const previous=galleryUrls[galleryIdx]||'';
+ galleryUrls=buildGalleryUrls();
+ let idx=preferred?galleryUrls.findIndex(u=>sameGalleryImage(u,preferred)):-1;
+ if(idx<0&&previous)idx=galleryUrls.findIndex(u=>sameGalleryImage(u,previous));
+ if(idx<0){
+  const v=selectedVariant(),vimg=v?variantImg(v):'';
+  if(vimg)idx=galleryUrls.findIndex(u=>sameGalleryImage(u,vimg))}
+ galleryIdx=idx>=0?idx:0;
+ const big=$('big'),wrap=$('bigwrap');
+ if(big&&galleryUrls.length)big.src=galleryUrls[galleryIdx];
+ if(wrap)wrap.classList.toggle('single',galleryUrls.length<2);
+ const count=$('gcount');
+ if(count)count.textContent=galleryUrls.length?(galleryIdx+1)+' / '+galleryUrls.length:'';
+ const dots=$('gdots');
+ if(dots){
+  const signature=galleryUrls.join('\n');
+  if(dots.dataset.signature!==signature){
+   dots.innerHTML=galleryUrls.map((u,i)=>
+    '<button type="button" data-gallery-i="'+i+'" aria-label="View image '+(i+1)+'"></button>').join('');
+   dots.dataset.signature=signature}
+  dots.querySelectorAll('button').forEach((b,i)=>{
+   b.classList.toggle('on',i===galleryIdx);
+   b.setAttribute('aria-current',i===galleryIdx?'true':'false')})}
+ renderGalleryThumbs()}
+function showGallery(i){
+ if(!galleryUrls.length)syncGallery();
+ if(!galleryUrls.length)return;
+ galleryTouched=true;
+ galleryIdx=galleryStep(i,0,galleryUrls.length);
+ syncGallery(galleryUrls[galleryIdx])}
+function stepGallery(step){
+ if(galleryUrls.length<2)return;
+ showGallery(galleryStep(galleryIdx,step,galleryUrls.length))}
+function attachGallery(){
+ const wrap=$('bigwrap'),big=$('big');if(!wrap||!big)return;
+ let drag=null;
+ const resetDrag=()=>{drag=null;wrap.classList.remove('dragging');big.style.transform=''};
+ wrap.addEventListener('pointerdown',e=>{
+  if(e.button!==undefined&&e.button!==0)return;
+  if(e.target.closest('.garrow,.gdots'))return;
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,dx:0,dy:0};
+  wrap.classList.add('dragging');
+  try{wrap.setPointerCapture(e.pointerId)}catch(err){}});
+ wrap.addEventListener('pointermove',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  drag.dx=e.clientX-drag.x;drag.dy=e.clientY-drag.y;
+  if(Math.abs(drag.dx)>Math.abs(drag.dy))
+   big.style.transform='translateX('+Math.max(-70,Math.min(70,drag.dx*.35))+'px)'});
+ wrap.addEventListener('pointerup',e=>{
+  if(!drag||e.pointerId!==drag.id)return;
+  const step=swipeStep(drag.dx,drag.dy);
+  const tapped=Math.abs(drag.dx)<8&&Math.abs(drag.dy)<8;
+  resetDrag();
+  if(step)stepGallery(step);
+  else if(tapped&&window.openZoom)openZoom()});
+ wrap.addEventListener('pointercancel',resetDrag);
+ wrap.addEventListener('dragstart',e=>e.preventDefault());
+ wrap.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'){e.preventDefault();stepGallery(-1)}
+  else if(e.key==='ArrowRight'){e.preventDefault();stepGallery(1)}});
+ const prev=$('gprev'),next=$('gnext'),dots=$('gdots');
+ if(prev)prev.onclick=()=>stepGallery(-1);
+ if(next)next.onclick=()=>stepGallery(1);
+ if(dots)dots.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-gallery-i]');
+  if(b)showGallery(parseInt(b.dataset.galleryI))})}
+function render(){
+ const p=cur,logo=brandLogo(p[4]);
+ const previousGallery=galleryUrls[galleryIdx]||'';
+ const crumbs=p[5]?p[5].split('>').map(x=>x.trim()).filter(Boolean):[];
+ const acc=accessoryProducts(PRODUCTS,p,12);
+ const accSlugs=new Set(acc.map(r=>slugOf(r[2])));
+ const rel=relatedProducts(PRODUCTS,p,12).filter(r=>!accSlugs.has(slugOf(r[2]))).slice(0,4);
+ const recent=recentCards();
+ $('app').innerHTML=
+ '<div class="crumbs"><a href="https://www.mystrollers.com/">Home</a>'+
+  crumbs.map(c=>' › <a href="'+esc(categoryUrl(c))+'">'+esc(c)+'</a>').join('')+'</div>'+
+ '<div class="main"><section class="gallery"><div class="big" id="bigwrap" tabindex="0" role="region" aria-label="Product photos. Swipe left or right, or use the arrows, to change photo."><img id="big" src="'+esc(previousGallery||p[3])+'" alt="" draggable="false">'+
+ '<button type="button" class="garrow gprev" id="gprev" aria-label="Previous photo">‹</button>'+
+ '<button type="button" class="garrow gnext" id="gnext" aria-label="Next photo">›</button>'+
+ '<span class="gcount" id="gcount" aria-live="polite"></span>'+
+ '<div class="gdots" id="gdots" aria-label="Choose product photo"></div></div>'+
+ '<div class="thumbs" id="thumbs">'+galleryImages().map((u,i)=>
+  '<button type="button" data-img="'+esc(u)+'" data-i="'+i+'" class="'+(i===0?'on':'')+'" aria-label="View image '+(i+1)+'"><img src="'+esc(u)+'" alt="" loading="lazy" draggable="false"></button>').join('')+'</div></section>'+
+ '<section>'+(logo?'<img class="brandlogo" src="'+esc(logo)+'" alt="'+esc(p[4])+'" onerror="this.outerHTML=\'<div class=brandtext>'+esc(p[4])+'</div>\'">'
+  :'<div class="brandtext">'+esc(p[4]||'Baby Central')+'</div>')+
+ '<div class="sku" id="sku"></div><h1>'+esc(p[0])+'</h1>'+
+ '<div class="price">'+money(p[1])+'</div>'+
+ '<span class="stock" id="stock"></span><div class="stockqty" id="stockqty"></div>'+
+ '<div class="colorline" id="colorline" style="display:none">Color: <b id="colorname"></b></div>'+
+ '<div class="tiles" id="tiles"></div>'+
+ '<div class="buyrow"><div class="qty"><button type="button" id="qminus" aria-label="Less">−</button>'+
+ '<input id="q" value="'+qtyN+'" inputmode="numeric" aria-label="Quantity"><button type="button" id="qplus" aria-label="More">+</button></div>'+
+ '<a class="addcart" id="addcart" href="'+esc(productPageUrl(p))+'">🛒 Add to Cart</a></div>'+
+ '<a class="buynow" id="buynow" href="'+esc(productPageUrl(p))+'">Buy Now — Checkout</a>'+
+ '<a class="registry" id="registry" href="#">Add to Registry</a>'+
+ '<div class="notify" id="notify"><h3>Notify me when it\'s back</h3>'+
+ '<p>Leave your cell or email and we will let you know when this item is available. No spam.</p>'+
+ '<div class="nrow"><input id="notifyContact" placeholder="Cell or email" autocomplete="off">'+
+ '<input id="notifyHp" type="text" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">'+
+ '<button type="button" id="notifyBtn">Notify Me</button></div>'+
+ '<div class="nmsg" id="notifyMsg"></div></div>'+
+ '<div class="actrow"><a id="compare" href="'+esc(compareUrl(p))+'">⇄ Compare</a>'+
+ '<a id="wishlist" href="'+WISHLIST_URL+'">♡ Wishlist</a>'+
+ '<button type="button" id="share" class="share-button" data-title="'+esc(p[0])+'" data-url="'+esc(oldShareData(p).url)+'">Share this product ↗</button></div>'+
+ '<div class="pm"><div class="pm-head"><span class="pm-ic">$</span><div><h3>Price Match</h3>'+
+ '<p class="pm-sub">Authorized dealer · Brand new</p></div></div>'+
+ '<p>Found it for less at another authorized store? Send us the link and we will match the price on this item.</p>'+
+ '<a id="pm" href="#">Request a Price Match <span aria-hidden="true">→</span></a></div>'+
+ '<div class="svc">'+
+ '<div class="svcbox svc-store"><h3>In Store to Try — Call/Text First</h3>'+
+ '<p>Brooklyn Showroom — call or text to check it is here</p>'+
+ '<div class="svc-btns"><a class="svc-call" href="tel:+17183722229">Call</a>'+
+ '<a class="svc-text" href="sms:+17183722229">Text Us</a></div></div>'+
+ '<div class="svcbox svc-delivery"><span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h12v11H2zM14 9h4.2L21 12.4V16h-7z"/><circle cx="6.5" cy="17.8" r="2"/><circle cx="17" cy="17.8" r="2"/></svg></span>'+
+ '<h3>We Ship Nationwide</h3><p class="svc-ship">Free shipping over $50*</p>'+
+ '<hr class="svc-divider"><p class="svc-local">Local Delivery — Tri-State NY Area</p>'+
+ '<p>'+esc(deliveryLine(p))+'</p>'+
+ '<p class="svc-call">Call or text <a href="tel:+17183722229">718-372-2229</a> to schedule.</p></div></div>'+
+ '<div class="perks">'+
+ '<div class="perk"><span class="ic">↩️</span><span><b>21-day returns</b> · Free shipping over $50*</span></div></div>'+
+ '</section></div>'+
+ '<section class="sections"><h2>Description</h2><div id="desc">'+(p[8]?sanitizeDesc(p[8]):DETAILS_STATE==='loading'?'<div class="skel" aria-hidden="true"><div class="sk skel-line"></div><div class="sk skel-line"></div><div class="sk skel-line short"></div></div>':sanitizeDesc(''))+'</div>'+
+ '<h2>Specifications</h2><table class="specs" id="specs"></table></section>'+
+(acc.length?'<section class="related accessories"><h2>Accessories for this item</h2><div class="relgrid">'+acc.map((r,i)=>{
+   const s=stockForProduct(r);
+   return '<div class="rel acc-card" data-acc-i="'+i+'"><a class="rel" href="'+esc(slugOf(r[2]))+'.html"><span class="ri"><img src="'+esc(r[3])+'" alt="" loading="lazy"></span><b>'+esc(r[0])+'</b><span class="rp">'+money(r[1])+'</span>'+
+   (s?'<span class="rs '+stockClass(s)+'">'+stockLabel(s)+'</span>':'<span class="rs rs-none" aria-hidden="true">Available to Order</span>')+'</a>'+
+   '<div class="accbtns"><a class="acc-cart" data-acc-i="'+i+'" href="'+esc(slugOf(r[2]))+'.html" aria-label="Add '+esc(r[0])+' to cart">🛒 Add to Cart</a>'+
+   '<a class="acc-reg" data-acc-i="'+i+'" href="'+esc(accessoryRegistryUrl(r,null))+'" aria-label="Add '+esc(r[0])+' to your registry">Add to Registry</a></div></div>'}).join('')+'</div></section>':'')+
+ (acc.length?'<section class="bundle" id="bundle"><h2>Complete the set</h2><div id="bundleRows"></div>'+
+ '<button type="button" class="addall" id="addAll" disabled>Add All to Cart</button> '+
+ '<span class="bp" id="bundleTotal"></span><div class="nmsg" id="bundleMsg"></div></section>':'')+
+ (recent.length?'<section class="related recently-viewed"><h2>Recently viewed</h2><div class="relgrid">'+recent.map(r=>
+   '<a class="rel" href="'+esc(r.slug)+'.html"><span class="ri"><img src="'+esc(r.image)+'" alt="" loading="lazy"></span><b>'+esc(r.name)+'</b><span class="rp">'+money(r.price)+'</span></a>').join('')+'</div></section>':'')+
+ (rel.length?'<section class="related"><h2>You may also like</h2><div class="relgrid">'+rel.map(r=>{
+   const s=stockForProduct(r);
+   return '<a class="rel" href="'+esc(slugOf(r[2]))+'.html"><span class="ri"><img src="'+esc(r[3])+'" alt="" loading="lazy"></span><b>'+esc(r[0])+'</b><span class="rp">'+money(r[1])+'</span>'+
+   (s?'<span class="rs '+stockClass(s)+'">'+stockLabel(s)+'</span>':'<span class="rs rs-none" aria-hidden="true">Available to Order</span>')+'</a>'}).join('')+'</div></section>':'')+
+'<section class="reviews"><h2>What Brooklyn Parents Say</h2>'+
+ '<div class="revhead"><span class="stars">★★★★★</span> 4.9 · 431 Google reviews</div>'+
+ '<div class="revgrid">'+GOOGLE_REVIEWS.map(r=>'<div class="rev"><span class="stars">★★★★★</span>'+
+ '<p>“'+esc(r.text)+'”</p><b>'+esc(r.name)+'</b><span>Google review ('+esc(r.when)+')</span></div>').join('')+'</div>'+
+ '<p><a href="'+GOOGLE_REVIEWS_URL+'" target="_blank" rel="noopener">Read all our reviews on Google</a></p></section>';
+ $('thumbs').addEventListener('click',e=>{const b=e.target.closest('button[data-img]');if(!b)return;
+  const i=galleryUrls.findIndex(u=>sameGalleryImage(u,b.dataset.img));
+  if(i>=0)showGallery(i)});
+ attachGallery();
+ syncGallery(previousGallery||p[3]);
+ $('share').onclick=async()=>{
+  const btn=$('share'),data={title:btn.dataset.title||cur[0],
+   url:btn.dataset.url||oldShareData(cur).url};
+  if(navigator.share){
+   try{await navigator.share(data);return}
+   catch(e){if(e&&e.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(data.url)}
+  catch(e){const t=document.createElement('textarea');t.value=data.url;
+   document.body.appendChild(t);t.select();
+   try{document.execCommand('copy')}catch(e2){}
+   t.remove()}
+  btn.textContent='Link copied ✓';
+  setTimeout(()=>{if(btn.isConnected)btn.textContent='Share this product ↗'},2500)};
+ attachFeatures(acc);
+ $('qminus').onclick=()=>setQty(qtyN-1);$('qplus').onclick=()=>setQty(qtyN+1);
+ $('q').addEventListener('change',()=>setQty(parseInt($('q').value)||1));
+ setMeta(p);renderBuy()}
+function setQty(n){qtyN=Math.max(1,Math.min(9,n));const q=$('q');if(q)q.value=qtyN;renderBuy()}
+function selectedVariant(){return sel>=0?variants[sel]:null}
+function renderBuy(){
+ if(!cur||!$('addcart'))return;
+ const v=selectedVariant(),label=v?cleanColorLabel(v.label):'';
+ const colorline=$('colorline');
+ if(variants.length>1||label){colorline.style.display='';$('colorname').textContent=label||'Pick a color'}
+ else colorline.style.display='none';
+ document.querySelectorAll('#tiles .tile').forEach((el,i)=>el.classList.toggle('on',i===sel));
+ const vs=v?stockForVariant(v.variantId):null;
+ const s=vs||stockForProduct(cur);
+ const st=$('stock');
+ if(s){st.className='stock show '+stockClass(s);st.textContent=stockLabel(s)}
+ else{st.className='stock';st.textContent=''}
+ // Qty is exact-variant only: selected color shows that color's
+ // qty and updates on tile pick; no color picked on a multi-color
+ // item (or variants not resolved yet) hides it rather than
+ // showing a summed total. Single/no-variant items use the
+ // product row. Unknown/0/backorder/out/untracked stay hidden.
+ const qel=$('stockqty');
+ if(qel)qel.textContent=!resolved?'':stockQtyLabel(v?vs:(variants.length>1?null:stockForProduct(cur)));
+ const deep=v?variantDeepUrl(cur[2],v.variantId):productPageUrl(cur);
+ const cart=v?cartUrlFor(cur[2],v.variantId,qtyN):'';
+ const btn=$('addcart');
+ btn.href=cart||productPageUrl(cur);
+ btn.textContent='🛒 Add to Cart';
+ btn.title=cart?'Add to Cart':'Pick a color first';
+ $('registry').href=registryUrl(cur[0],cur[1],v?variantImg(v):cur[3],deep,label);
+ const bn=$('buynow');
+ if(bn){bn.href=buyNowUrl(cur,v&&v.variantId,qtyN)||productPageUrl(cur);
+  bn.textContent=cart?'Buy Now — Checkout':'Buy Now — pick your color'}
+ const sb=$('stickybar');
+ if(sb){$('stickyImg').src=v?variantImg(v):cur[3];
+  $('stickyName').textContent=cur[0];$('stickyPrice').textContent=money(cur[1]);
+  $('stickyCart').href=cart||productPageUrl(cur)}
+ const nt=$('notify');
+ if(nt)nt.classList.toggle('show',!!s&&(s.code===0||s.code===1));
+ if(typeof updateBundle==='function')updateBundle();
+ const wl=$('wishlist');if(wl)wl.href=wishlistUrl(cur,v&&v.variantId);
+ $('pm').href=priceMatchUrl(cur,label,v&&v.variantId);
+ const sk=skuFor(cur,v),skuEl=$('sku');
+ if(skuEl)skuEl.textContent=sk?sk.label+': '+sk.value:'';
+ $('specs').innerHTML=specRows(cur,label,v).map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join('');
+ setMeta(cur)}
+function renderTiles(){
+ const box=$('tiles');if(!box)return;
+ if(variants.length<2){box.innerHTML='';renderBuy();return}
+ box.innerHTML=variants.map((v,i)=>{
+  const label=cleanColorLabel(v.label)||('Option '+(i+1));
+  // Tile = image + price only (Mike Dec 29 2026): no color
+  // title text in the box, the Color line above the tiles
+  // shows the selected color. Hover/focus shows the color
+  // name as a tooltip (data-color); tap still selects.
+  return '<button type="button" class="tile" data-i="'+i+'" data-color="'+esc(label)+'" aria-label="'+esc(label)+'">'+
+   '<img src="'+esc(variantImg(v))+'" alt="" loading="lazy" onerror="this.src=\''+esc(cur[3])+'\'">'+
+   '<span class="tp">'+money(cur[1])+'</span></button>'}).join('');
+ box.addEventListener('click',e=>{const b=e.target.closest('.tile');if(b)pick(parseInt(b.dataset.i))});
+ renderBuy()}
+function pick(i,keepPhoto){
+ sel=i;const v=selectedVariant();if(!v)return;
+ // Choosing a color shows that color photo. Async re-renders use
+ // keepPhoto so they never undo a photo the customer swiped to,
+ // while sel/color/SKU/cart state stays exactly as selected.
+ syncGallery(keepPhoto?(galleryUrls[galleryIdx]||variantImg(v)):variantImg(v));
+ try{const u=new URL(location.href);u.searchParams.set('id',v.variantId);
+  history.replaceState(null,'',u.pathname+'?'+u.searchParams.toString())}catch(e){}
+ renderBuy()}
+// Stay ALWAYS (Mike Dec 30 5:41 AM: Add to Cart and Buy Now
+// went to the old product page, Add to Registry said "Could
+// not check this item"). Root cause: product never got the
+// search stay-always fix — before the exact-variant resolve
+// finished (or when no color was proven / the resolve failed
+// or came back empty), the buttons' href was the old product
+// page and the click handlers let that navigation happen; a
+// failed/empty resolve was silent and never retried. Fix:
+// buttons never point at the old page, every click is held
+// here, a missing/failed resolve is retried fresh on tap
+// (10s), and an unproven color stays with a Pick a color /
+// Could not check oval — never navigates, never guesses.
+function resolveVariants(force){
+ if(variantPromise&&!force)return variantPromise;
+ variantPromise=(async()=>{
+  const prevId=selectedVariant()?String(selectedVariant().variantId):'';
+  try{
+   const ctl=('AbortController' in window)?new AbortController():null;
+   const to=ctl?setTimeout(()=>ctl.abort(),10000):null;
+   let r;
+   try{r=await fetch(BC_API,{method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({action:'search-variant-resolve',urls:[cur[2]]}),
+    signal:ctl?ctl.signal:undefined})}
+   finally{if(to)clearTimeout(to)}
+   if(!r.ok)throw new Error(r.status);
+   const d=await r.json();
+   const hit=d&&d.results&&(d.results[cur[2]]||d.results[cur[2].replace(/\/$/,'')]);
+   let all=(hit&&(hit.allVariants||hit.variants))||[];
+   if(!all.length&&hit&&hit.soleVariant)all=[hit.soleVariant];
+   variants=all.filter(v=>/^\d+$/.test(String(v.variantId||'')));
+   resolved=true;
+   const want=new URLSearchParams(location.search).get('id');
+   let idx=prevId?variants.findIndex(v=>String(v.variantId)===prevId):-1;
+   if(idx<0&&want)idx=variants.findIndex(v=>String(v.variantId)===want);
+   if(idx<0&&variants.length===1)idx=0;
+   if(idx<0){const main=fileId(cur[3]);
+    const hits=variants.filter(v=>String(v.imageId||'')===main);
+    if(hits.length===1)idx=variants.indexOf(hits[0])}
+   sel=idx;
+   renderTiles();
+   if(sel>=0)pick(sel,galleryTouched);
+   return variants.length>0;
+  }catch(e){
+   if(!variants.length)resolved=false;
+   return false}})();
+ return variantPromise}
+async function ensureExactVariant(el,label){
+ if(selectedVariant())return selectedVariant();
+ if(el&&el.dataset.busy)return null;
+ if(el){el.dataset.busy='1';el.setAttribute('aria-busy','true');
+  el.textContent='Checking…'}
+ try{
+  await Promise.race([resolveVariants(),
+   new Promise(r=>setTimeout(r,10000))]);
+  // Failed/empty first resolve: one fresh retry on tap, same
+  // as search. Resolved multi-color with no proven color is a
+  // genuine pick-color, not a stale result — no refetch.
+  if(!selectedVariant()&&(!resolved||!variants.length))
+   await Promise.race([resolveVariants(true),
+    new Promise(r=>setTimeout(r,10000))]);
+ }catch(e){}
+ if(el){delete el.dataset.busy;el.removeAttribute('aria-busy');
+  el.textContent=label}
+ return selectedVariant()}
+function pickColorStay(el,label){
+ const multi=variants.length>1;
+ showToastMsg(multi?'Pick a color first':'Could not check this item — tap again');
+ const tiles=$('tiles');
+ if(tiles){tiles.classList.add('pickcolor');
+  tiles.scrollIntoView({behavior:'smooth',block:'center'});
+  setTimeout(()=>tiles.classList.remove('pickcolor'),4000)}
+ if(el){el.textContent=multi?'Pick a color first':'Could not check — tap again';
+  setTimeout(()=>{if(el.isConnected&&!el.dataset.busy)
+   el.textContent=label},3000)}}
+async function loadConfig(){
+ try{
+  const r=await fetch(BC_API,{method:'POST',headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({action:'search-config',builtAt:BUILT_AT})});
+  if(!r.ok)return;const d=await r.json();
+  if(d.stock&&d.stock.p)STOCK=d.stock;
+  // Staff Update Now catalog override: merge fresh fields, keep
+  // baked description/GTIN (override rows carry 8 fields only).
+  if(Array.isArray(d.catalog)&&d.catalog.length>2000){
+   const bySlug=new Map(PRODUCTS.map(p=>[slugOf(p[2]),p]));
+   d.catalog.forEach(row=>{const old=bySlug.get(slugOf(row[2]));
+    if(old){for(let i=0;i<8;i++)old[i]=row[i]}
+    else PRODUCTS.push([...row,'','','',''])});
+   if(cur){const fresh=PRODUCTS.find(p=>slugOf(p[2])===slugOf(cur[2]));if(fresh)cur=fresh}}
+  if(cur){render();if(resolved)renderTiles();if(sel>=0)pick(sel,true)}
+ }catch(e){}}
+let BUNDLE=[];
+function updateBundle(){
+ const btn=$('addAll'),tot=$('bundleTotal');if(!btn)return;
+ const v=selectedVariant();
+ const items=[{price:cur[1],checked:true},
+  ...BUNDLE.map(b=>({price:b.p[1],checked:!!(b.el&&b.el.checked&&b.variant)}))];
+ if(tot)tot.textContent='Total '+money(bundleTotal(items));
+ btn.disabled=!v;
+ btn.textContent=v?'Add All to Cart':'Pick your color first'}
+// Accessory buttons + Complete the set share ONE batch resolve
+// for all shown accessories (max 12, resolver allows 24).
+// Exact variant only; results cached per product URL so the
+// config re-render does not refetch or lose resolved buttons.
+let ACC_ITEMS=[],ACC_PROMISE=null;
+const ACC_CACHE=new Map();
+function applyAccessoryButtons(){
+ ACC_ITEMS.forEach((b,i)=>{
+  const cart=document.querySelector('.acc-cart[data-acc-i="'+i+'"]');
+  const reg=document.querySelector('.acc-reg[data-acc-i="'+i+'"]');
+  if(cart){const url=accessoryCartUrl(b.p,b.variant);
+   cart.href=url||slugOf(b.p[2])+'.html';
+   cart.title=url?'Add to Cart':'Pick your color on the next page'}
+  if(reg)reg.href=accessoryRegistryUrl(b.p,b.variant)})}
+async function resolveAccessories(acc){
+ ACC_ITEMS=acc.map(p=>({p,variant:ACC_CACHE.get(p[2])||null,
+  done:ACC_CACHE.has(p[2]),el:null}));
+ BUNDLE=ACC_ITEMS.slice(0,3);
+ const box=$('bundleRows');
+ if(box){
+  box.innerHTML='<div class="brow"><img src="'+esc(cur[3])+'" alt="">'+
+   '<input type="checkbox" checked disabled aria-label="This item">'+
+   '<span class="bn"><b>'+esc(cur[0])+'</b><br>This item</span>'+
+   '<span class="bp">'+money(cur[1])+'</span></div>'+
+   BUNDLE.map((b,i)=>'<label class="brow dis" id="brow'+i+'"><img src="'+esc(b.p[3])+'" alt="">'+
+   '<input type="checkbox" id="bcheck'+i+'" disabled>'+
+   '<span class="bn"><b>'+esc(b.p[0])+'</b><br><span id="bnote'+i+'">Checking options\u2026</span></span>'+
+   '<span class="bp">'+money(b.p[1])+'</span></label>').join('');
+  BUNDLE.forEach((b,i)=>{b.el=$('bcheck'+i);
+   if(b.el)b.el.addEventListener('change',updateBundle)})}
+ const applyBundle=()=>{
+  BUNDLE.forEach((b,i)=>{
+   const row=$('brow'+i),note=$('bnote'+i);
+   if(b.variant){if(b.el){b.el.disabled=false;b.el.checked=true}
+    if(row)row.classList.remove('dis');
+    if(note)note.textContent=cleanColorLabel(b.variant.label)||'Add this item'}
+   else if(b.done&&note)
+    note.textContent='Pick its color on its product page \u2014 not added automatically'});
+  updateBundle()};
+ applyAccessoryButtons();applyBundle();
+ const todo=ACC_ITEMS.filter(b=>!b.done);
+ if(!todo.length){ACC_PROMISE=Promise.resolve();return ACC_PROMISE}
+ ACC_PROMISE=(async()=>{
+  try{
+   const r=await fetch(BC_API,{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({action:'search-variant-resolve',urls:todo.map(b=>b.p[2])})});
+   if(!r.ok)throw new Error(r.status);
+   const d=await r.json();
+   todo.forEach(b=>{
+    const hit=d&&d.results&&(d.results[b.p[2]]||d.results[b.p[2].replace(/\/$/,'')]);
+    b.variant=exactVariantFor(b.p,(hit&&(hit.allVariants||hit.variants))||[]);
+    b.done=true;ACC_CACHE.set(b.p[2],b.variant)});
+  }catch(e){todo.forEach(b=>{b.variant=null;b.done=true})}
+  applyAccessoryButtons();applyBundle()})();
+ return ACC_PROMISE}
+function attachAccessoryButtons(){
+ const sec=document.querySelector('.accessories');
+ if(!sec)return;
+ sec.addEventListener('click',async e=>{
+  const a=e.target.closest('.acc-cart,.acc-reg');
+  if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;
+  e.preventDefault();
+  if(a.dataset.busy)return;
+  a.dataset.busy='1';a.setAttribute('aria-busy','true');
+  const label=a.textContent;a.textContent='Checking\u2026';
+  // Wait for the exact-variant resolve (max 4s, same as search)
+  // so a fast tap still adds the exact color; on timeout the
+  // hrefs as they stand are used (cart = product page to pick
+  // color, registry = plain incoming item), never a guess.
+  try{await Promise.race([ACC_PROMISE||Promise.resolve(),
+   new Promise(r=>setTimeout(r,4000))])}catch(err){}
+  applyAccessoryButtons();
+  // Exact accessory Add to Cart stays on this page too.
+  // Registry and unresolved pick-color links navigate as before.
+  if(a.classList.contains('acc-cart')&&isCartAddUrl(a.href)){
+   delete a.dataset.busy;a.removeAttribute('aria-busy');
+   await addStayOnPage(a.href,a,'🛒 Add to Cart');
+   return}
+  if(a.classList.contains('acc-reg')){
+   const item=ACC_ITEMS[parseInt(a.dataset.accI)];
+   delete a.dataset.busy;a.removeAttribute('aria-busy');
+   if(item&&item.variant){
+    await addToRegistryStay(registryPayload(item.p[0],item.p[1],
+     accessoryVariantImg(item.p,item.variant),
+     variantDeepUrl(item.p[2],item.variant.variantId),
+     cleanColorLabel(item.variant.label)),a,'Add to Registry');
+    return}
+   location.href=slugOf(item?item.p[2]:cur[2])+'.html';return}
+  location.href=a.href})}
+function attachFeatures(acc){
+ // Sticky phone bar + zoom overlay (once per render).
+ const old=$('stickybar');if(old)old.remove();
+ const sb=document.createElement('div');sb.className='stickybar';sb.id='stickybar';
+ sb.innerHTML='<img id="stickyImg" src="'+esc(cur[3])+'" alt="">'+
+  '<span class="sp"><b id="stickyName"></b><span id="stickyPrice"></span></span>'+
+  '<a id="stickyCart" href="'+esc(productPageUrl(cur))+'">Add to Cart</a>';
+ document.body.appendChild(sb);
+ let ov=$('zoomov');
+ if(!ov){ov=document.createElement('div');ov.className='zoomov';ov.id='zoomov';
+  ov.innerHTML='<span class="zoomcount" id="zoomCount"></span>'+
+   '<button type="button" class="zoomx" id="zoomX" aria-label="Close zoom">×</button>'+
+   '<img id="zoomImg" alt="" draggable="false">'+
+   '<span class="zoomhint">Pinch to zoom · swipe for next photo</span>';
+  document.body.appendChild(ov);attachZoom(ov)}
+ // Main + sticky Add to Cart: exact variant fetch, stay here.
+ // Unresolved stays with pick-color oval (Dec 30); only
+ // modified clicks keep default navigation.
+ initCartCount();
+ const attachAddCart=(el,label)=>{if(!el)return;el.onclick=async e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;
+  e.preventDefault();
+  if(el.dataset.busy)return;
+  const v=await ensureExactVariant(el,label);
+  const add=v?cartUrlFor(cur[2],v.variantId,qtyN):'';
+  if(!add){pickColorStay(el,label);return}
+  addStayOnPage(add,el,label)}};
+ attachAddCart($('addcart'),'🛒 Add to Cart');
+ attachAddCart($('stickyCart'),'Add to Cart');
+ const regBtn=$('registry');
+ if(regBtn)regBtn.onclick=async e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;
+  e.preventDefault();
+  if(regBtn.dataset.busy)return;
+  const v=await ensureExactVariant(regBtn,'Add to Registry');
+  if(!v){pickColorStay(regBtn,'Add to Registry');return}
+  addToRegistryStay(registryPayload(cur[0],cur[1],variantImg(v),
+   variantDeepUrl(cur[2],v.variantId),cleanColorLabel(v.label)),
+   regBtn,'Add to Registry')};
+ const bn=$('buynow');
+ if(bn)bn.onclick=async e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;
+  e.preventDefault();
+  if(bn.dataset.busy)return;
+  const label=bn.textContent;
+  const v=await ensureExactVariant(bn,label);
+  const add=v?cartUrlFor(cur[2],v.variantId,qtyN):'';
+  const co=checkoutUrlFor(cur[2]);
+  if(!add||!co){pickColorStay(bn,label);return}
+  bn.dataset.busy='1';bn.textContent='Adding…';
+  try{await fetch(add,{credentials:'include',mode:'no-cors'});
+   location.href=co}
+  catch(err){location.href=add}};
+ const nBtn=$('notifyBtn');
+ if(nBtn)nBtn.onclick=async()=>{
+  const contact=$('notifyContact').value.trim(),msg=$('notifyMsg');
+  if(!notifyContactOk(contact)){msg.textContent='Please enter a valid cell number or email.';return}
+  nBtn.disabled=true;msg.textContent='Saving…';
+  const v=selectedVariant();
+  try{
+   const r=await fetch(BC_API,{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({action:'notify-back-in-stock',contact,
+     slug:slugOf(cur[2]),name:cur[0],variantId:v?v.variantId:'',
+     color:v?cleanColorLabel(v.label):'',url:shareUrl(cur,v&&v.variantId),
+     website:$('notifyHp').value})});
+   const d=await r.json().catch(()=>({}));
+   if(!r.ok||!d.ok)throw new Error(d.error||r.status);
+   msg.textContent='You are on the list ✓ We will let you know.';
+   $('notifyContact').value='';
+  }catch(e){msg.textContent='Could not save. Please call or text 718-372-2229.'}
+  nBtn.disabled=false};
+ if(acc&&acc.length){resolveAccessories(acc);attachAccessoryButtons()}
+ const addAll=$('addAll');
+ if(addAll)addAll.onclick=async()=>{
+  const v=selectedVariant();if(!v)return;
+  if(addAll.dataset.busy)return;
+  addAll.dataset.busy='1';addAll.disabled=true;addAll.textContent='Adding…';
+  // Accessories first, then the main item — all by credentialed
+  // fetch, staying on this page with Added confirmation.
+  let added=0,failed=false;
+  for(const b of BUNDLE){
+   if(b.el&&b.el.checked&&b.variant){
+    try{await fetch(cartUrlFor(b.p[2],b.variant.variantId,1),
+     {credentials:'include',mode:'no-cors'});added++}catch(e){failed=true}}}
+  const mainAdd=cartUrlFor(cur[2],v.variantId,qtyN);
+  try{await fetch(mainAdd,{credentials:'include',mode:'no-cors'});
+   added+=cartQtyFromAddUrl(mainAdd)}catch(e){failed=true}
+  delete addAll.dataset.busy;addAll.disabled=false;
+  if(added){const count=bumpCartCount(added);showAddedToast(count);
+   addAll.textContent=failed?'Added \u2713 \u2014 some items failed':'Added \u2713';
+   setTimeout(()=>{if(addAll.isConnected&&!addAll.dataset.busy)updateBundle()},2200)}
+  else{addAll.textContent='Could not add \u2014 tap again';
+   setTimeout(()=>{if(addAll.isConnected&&!addAll.dataset.busy)updateBundle()},3000)}
+  if(failed&&added)showAddedToast(bumpCartCount(0))}}
+function attachZoom(ov){
+ const img=ov.querySelector('#zoomImg');
+ let scale=1,tx=0,ty=0;const pts=new Map();let start=null,moved=false;
+ const apply=()=>{img.style.transform='translate('+tx+'px,'+ty+'px) scale('+scale+')'};
+ const show=()=>{img.src=galleryUrls[galleryIdx]||cur[3];
+  ov.querySelector('#zoomCount').textContent=galleryUrls.length?
+   (galleryIdx+1)+' / '+galleryUrls.length:'';scale=1;tx=0;ty=0;apply()};
+ window.openZoom=()=>{show();ov.classList.add('open')};
+ const close=()=>ov.classList.remove('open');
+ ov.querySelector('#zoomX').onclick=close;
+ ov.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+ ov.addEventListener('pointerdown',e=>{
+  if(e.target.closest('.zoomx'))return;
+  pts.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=false;
+  try{ov.setPointerCapture(e.pointerId)}catch(err){}
+  start={d:pts.size===2?dist():0,scale,tx,ty,
+   x:e.clientX,y:e.clientY}});
+ const dist=()=>{const a=[...pts.values()];
+  return Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y)};
+ ov.addEventListener('pointermove',e=>{
+  if(!pts.has(e.pointerId))return;
+  pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pts.size===2&&start&&start.d>0){
+   scale=Math.max(1,Math.min(4,start.scale*dist()/start.d));moved=true;apply()}
+  else if(pts.size===1&&start){
+   const dx=e.clientX-start.x,dy=e.clientY-start.y;
+   if(Math.abs(dx)+Math.abs(dy)>8)moved=true;
+   if(scale>1){tx=start.tx+dx;ty=start.ty+dy;apply()}}});
+ const up=e=>{
+  const wasSwipe=pts.size===1&&start&&scale===1&&
+   Math.abs(e.clientX-start.x)>=42&&
+   Math.abs(e.clientX-start.x)>Math.abs(e.clientY-start.y)*1.25;
+  pts.delete(e.pointerId);
+  if(wasSwipe){stepGallery(e.clientX<start.x?1:-1);show()}
+  else if(!moved&&e.target===ov)close();
+  if(!pts.size)start=null};
+ ov.addEventListener('pointerup',up);
+ ov.addEventListener('pointercancel',e=>pts.delete(e.pointerId));
+ img.addEventListener('dblclick',()=>{scale=scale>1?1:2;tx=0;ty=0;apply()})}
+function renderHome(){
+ document.title='Baby Central Brooklyn — Shop';
+ const picks=['bugaboo-fox-5-renew-complete-stroller','uppababy-vista-v3-stroller',
+  'doona-x-infant-car-seat-with-base','uppababy-minu-v3-lightweight-single-stroller',
+  'cybex-gazelle-s2-stroller','uppababy-mamaroo','clek-liing-infant-car-seat',
+  'maxi-cosi-moa-8-in-1-high-chair'];
+ const rel=picks.map(s=>PRODUCTS.find(p=>slugOf(p[2])===s)).filter(Boolean);
+ $('app').innerHTML='<div class="state"><h1>Baby Central Brooklyn</h1>'+
+  '<p>Search for any item, or start with a favorite below.</p>'+
+  '<a class="btn" href="https://search.mystrollers.com/">Search all products</a></div>'+
+  '<section class="related"><h2>Popular right now</h2><div class="relgrid">'+rel.map(r=>
+   '<a class="rel" href="'+esc(slugOf(r[2]))+'.html"><span class="ri"><img src="'+esc(r[3])+'" alt="" loading="lazy"></span><b>'+esc(r[0])+'</b><span class="rp">'+money(r[1])+'</span></a>').join('')+'</div></section>'}
+function renderMissing(slug){
+ document.title='Item not found | Baby Central Brooklyn';
+ $('app').innerHTML='<div class="state"><h1>We could not find that item</h1>'+
+  '<p>It may have sold out or moved. Search for it, or call us at 718-372-2229 and we will help.</p>'+
+  '<a class="btn" href="https://search.mystrollers.com/?q='+encodeURIComponent(slug.replace(/-/g,' '))+'">Search for this item</a></div>'}
+async function loadDetails(slug){
+ DETAILS_STATE='loading';
+ try{
+  const r=await fetch(new URL(detailShard(slug),location.href).href);
+  if(!r.ok)throw new Error(r.status);
+  const d=await r.json();const hit=d&&d[slug];
+  if(cur&&slugOf(cur[2])===slug&&Array.isArray(hit)){
+   if((!cur[7]||!cur[7].length)&&Array.isArray(hit[0]))cur[7]=hit[0];
+   cur[8]=hit[1]||'';
+   DETAILS_STATE='done';
+   const desc=$('desc');if(desc)desc.innerHTML=sanitizeDesc(cur[8]);
+   syncGallery(galleryUrls[galleryIdx]||cur[3]);setMeta(cur);return}
+  DETAILS_STATE='done';
+ }catch(e){DETAILS_STATE='error';
+  const desc=$('desc');
+  if(desc&&cur&&!cur[8])desc.innerHTML=sanitizeDesc('')}}
+async function boot(){
+ // Header menu wired FIRST, before the catalog loads, so All
+ // Categories / Brands / pills work even on a slow connection
+ // (Mike Dec 29 7:57 PM). Explicit toggle instead of relying on
+ // native <details> alone; category links themselves are plain
+ // anchors and navigate normally — never intercepted.
+ const burger=$('bc-burger');
+ /* Anchor mobile menu overlay under logo/search bar, same as
+    search (Mike Dec 30 5:44 AM screenshot). */
+ const placeNav=()=>{const top=document.querySelector('.bc-top'),n=$('bc-nav');
+  if(top&&n)n.style.setProperty('--bc-nav-top',top.offsetHeight+'px')};
+ placeNav();addEventListener('resize',placeNav);
+ if(burger)burger.onclick=()=>{placeNav();const n=$('bc-nav');n.classList.toggle('bc-open');
+  burger.setAttribute('aria-expanded',n.classList.contains('bc-open'))};
+ const catDetails=document.querySelector('.bc-nav details');
+ if(catDetails){
+  const summary=catDetails.querySelector('summary');
+  const setCat=open=>{catDetails.open=open;
+   const n=$('bc-nav');if(n)n.classList.toggle('bc-cat-open',open);
+   if(summary)summary.setAttribute('aria-expanded',open)};
+  if(summary){summary.setAttribute('aria-haspopup','true');
+   summary.setAttribute('aria-expanded','false');
+   summary.addEventListener('click',e=>{e.preventDefault();
+    setCat(!catDetails.open)})}
+  document.addEventListener('click',e=>{
+   if(catDetails.open&&!catDetails.contains(e.target))setCat(false);
+   /* Tap outside the open mobile menu closes it — same as
+      search (Mike Dec 30 5:35 AM menu screenshot). */
+   const n=$('bc-nav');
+   if(n&&n.classList.contains('bc-open')&&!n.contains(e.target)&&
+      !(burger&&burger.contains(e.target))){
+    n.classList.remove('bc-open');
+    if(burger)burger.setAttribute('aria-expanded','false')}});
+  document.addEventListener('keydown',e=>{
+   if(e.key!=='Escape')return;
+   if(catDetails.open)setCat(false);
+   const n=$('bc-nav');
+   if(n&&n.classList.contains('bc-open')){n.classList.remove('bc-open');
+    if(burger)burger.setAttribute('aria-expanded','false')}})}
+ const form=$('bc-hform');
+ if(form){form.action='https://search.mystrollers.com/';form.method='get'}
+ try{
+  const r=await fetch(new URL('catalog.json',location.href).href);
+  if(!r.ok)throw new Error(r.status);
+  const d=await r.json();PRODUCTS=d.products||[];
+ }catch(e){
+  $('app').removeAttribute('aria-busy');
+  $('app').innerHTML='<div class="state"><h1>One moment</h1><p>Our catalog is updating. Please refresh, or call us at 718-372-2229.</p></div>';return}
+ const slug=slugFromLocation(location.pathname,location.search);
+ $('app').removeAttribute('aria-busy');
+ if(!slug){renderHome();loadConfig();return}
+ cur=PRODUCTS.find(p=>slugOf(p[2])===slug)||null;
+ if(!cur){renderMissing(slug);return}
+ DETAILS_STATE='loading';
+ rememberCurrent();
+ render();
+ loadDetails(slug);
+ variantPromise=resolveVariants();
+ loadConfig()}
+boot();
+</script>
+</body></html>
